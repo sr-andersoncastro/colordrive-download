@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ColorDrive — Veja na hora se a corrida compensa (Uber e 99)</title>
+<title>ColorDrive — O ecossistema completo do motorista de aplicativo (Uber e 99)</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Veja na hora se a corrida compensa. O ColorDrive mostra o ganho por km e por hora num card colorido por cima da oferta do Uber Motorista e do 99 Motorista. Só para Android. Teste grátis por 7 dias.">
+<meta name="description" content="O ecossistema completo do motorista de aplicativo: card colorido por cima da oferta do Uber e da 99, radar dos melhores horários e bairros, financeiro, painel do carro e a Ny, sua conselheira. Só para Android. Teste grátis por 7 dias.">
 <meta name="theme-color" content="#0A0E14">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -11,13 +11,13 @@
 <meta property="og:site_name" content="ColorDrive">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://colordrive.com.br/">
-<meta property="og:title" content="ColorDrive — Veja na hora se a corrida compensa">
-<meta property="og:description" content="Card colorido com ganho por km e por hora por cima da oferta do Uber e da 99. Só para Android. Teste grátis por 7 dias.">
+<meta property="og:title" content="ColorDrive — O ecossistema completo do motorista de aplicativo">
+<meta property="og:description" content="Decidir, rodar e lucrar num app só: card colorido na oferta do Uber e da 99, radar, financeiro, painel do carro e a Ny. Só para Android. Teste grátis por 7 dias.">
 <meta property="og:image" content="https://colordrive.com.br/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ColorDrive — Veja na hora se a corrida compensa">
+<meta name="twitter:title" content="ColorDrive — O ecossistema completo do motorista de aplicativo">
 <meta name="twitter:description" content="Card colorido com ganho por km e por hora por cima da oferta do Uber e da 99. Só para Android. Teste grátis por 7 dias.">
 <meta name="twitter:image" content="https://colordrive.com.br/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -218,6 +218,14 @@ footer img{height:70px;width:auto;display:block;margin-bottom:12px}
 #novidades .nota2{margin-top:14px;font-size:14px;color:var(--muted)}
 @media(max-width:900px){#novidades .gal{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){#novidades .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:12px;-webkit-overflow-scrolling:touch}#novidades figure,#novidades .ctacard{flex:0 0 84%;scroll-snap-align:center}}
+.pilares{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.pilar{background:#111821;border:1px solid #232c38;border-top:4px solid var(--c);border-radius:18px;padding:18px 16px}
+.pilar .pn{display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;background:var(--c);color:#0A0E14;font-weight:800}
+.pilares .pilar h3{margin:10px 0 6px;font-size:23px;color:#fff;letter-spacing:.2px}
+.pilar p{margin:0;color:#c9d1db;font-size:15px;line-height:1.5}
+@media (max-width:900px){.pilares{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.pilares{grid-template-columns:1fr}}
+.ecoimg{mix-blend-mode:lighten;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 7%,#000 93%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 7%,#000 93%,transparent 100%);mask-composite:intersect}
 </style>
 </head><body>
 
@@ -236,10 +244,20 @@ footer img{height:70px;width:auto;display:block;margin-bottom:12px}
   </nav>
 </header>
 
+<div class="ecotop" style="max-width:1240px;margin:6px auto 0">
+    <picture>
+      <source media="(max-width:760px)" srcset="img/cards-cores-vertical.webp" width="1199" height="1312">
+      <img src="img/cards-cores.webp" width="1672" height="941" alt="Os cards do ColorDrive com a Ny: vermelho (Horrível), verde (Essa dá pra ir), dourado (Tocou a boa) e laranja (Quem sabe), por cima da oferta da 99. Endereços borrados." class="ecoimg" style="display:block;width:100%;height:auto">
+    </picture>
+</div>
+<div class="ecotop" style="max-width:1100px;margin:6px auto 0">
+    <img src="img/ecossistema.webp" width="1199" height="1312" alt="ColorDrive, o ecossistema completo do motorista de aplicativo: análise de corridas, radar de oportunidades, histórico de ofertas, painel do veículo (OBD), controle de ganhos e gastos, Ny sua conselheira, integração Uber e 99, leitura automática das ofertas, rotas e navegação e financeiro automático." class="ecoimg" style="display:block;width:100%;height:auto">
+  </div>
+
 <div class="hero">
   <div>
-    <h1>Veja na hora se a corrida <em>compensa.</em></h1>
-    <p class="lead">O ColorDrive põe um card colorido por cima da oferta, com o ganho por km, o ganho por hora, o tempo e a nota do passageiro. Você bate o olho e decide.</p>
+    <h1>O ecossistema completo do <em>motorista de aplicativo.</em></h1>
+    <p class="lead">Tudo o que você precisa para decidir, rodar e lucrar, num app só. O card colorido por cima da oferta mostra na hora se a corrida compensa. O radar, o financeiro, o painel do carro e a Ny cuidam do resto.</p>
     <div class="cta">
       <a class="btn btn-green" href="#planos">Começar teste grátis</a>
       <a class="btn btn-line" href="#como">Ver como funciona</a>
@@ -258,6 +276,20 @@ footer img{height:70px;width:auto;display:block;margin-bottom:12px}
   </div>
 </div>
 </div>
+
+<section id="ecossistema" style="padding:8px 0 0"><div class="wrap">
+  <h2 style="margin-top:34px">Quatro frentes. Um app só.</h2>
+  <p class="lead2">O ColorDrive acompanha o motorista do começo ao fim do dia: na hora de aceitar, na hora de escolher onde rodar, no fim do mês e no carro.</p>
+  <div class="pilares">
+    <div class="pilar" style="--c:#22C55E"><span class="pn">1</span><h3>Decidir</h3><p>Card colorido por cima da oferta do Uber e da 99, com ganho por km e por hora, tempo, distância e o selo do passageiro. Você bate o olho e decide.</p></div>
+    <div class="pilar" style="--c:#FBBF24"><span class="pn">2</span><h3>Onde e quando rodar</h3><p>Radar dos melhores horários e bairros, mapa de calor e o histórico de todas as ofertas, aprendidos com as corridas que você mesmo recebe.</p></div>
+    <div class="pilar" style="--c:#FF9F1C"><span class="pn">3</span><h3>Dinheiro</h3><p>Financeiro com ganhos, combustível, manutenção e gastos fixos, metas da semana e do mês e lucro de verdade. Lê as listas da Uber, da 99 e as compras do cartão para você só conferir.</p></div>
+    <div class="pilar" style="--c:#EF4444"><span class="pn">4</span><h3>Carro e apoio</h3><p>Painel do carro com adaptador OBD (velocidade, giro, tanque, temperatura e consumo) e a Ny, sua conselheira, que responde sobre os seus números e fala com você.</p></div>
+  </div>
+  <div style="max-width:760px;margin:34px auto 0">
+    <img src="img/radar-melhor-hora.webp" width="1199" height="1312" loading="lazy" alt="A melhor hora e o melhor bairro do dia: o radar do ColorDrive aprende com as ofertas que você mesmo recebe e mostra as faixas de ouro do seu dia. Teste grátis por 7 dias." class="ecoimg" style="display:block;width:100%;height:auto">
+  </div>
+</div></section>
 
 <section id="novidades"><div class="wrap">
   <h2>Muito mais que um card.</h2>
@@ -421,10 +453,6 @@ footer img{height:70px;width:auto;display:block;margin-bottom:12px}
   <details><summary>Como pago?</summary><p>Por Pix, falando com a gente pelo WhatsApp. Você recebe o código de licença na hora.</p></details>
   <details><summary>Preciso da Acessibilidade ligada?</summary><p>Sim, é por ela que o app lê a oferta. No Android 13 ou mais novo, pode ser preciso tocar em “Permitir configurações restritas”. O app e o guia mostram como.</p></details>
   </div>
-</div></section>
-
-<section id="ecossistema" style="padding:24px 0 8px"><div style="max-width:1200px;margin:0 auto;padding:0 16px">
-  <img src="img/ecossistema.webp" width="1199" height="1312" loading="lazy" alt="ColorDrive: o ecossistema completo do motorista de aplicativo. Análise de corridas, radar de oportunidades, histórico de ofertas, painel do veículo (OBD), controle de ganhos e gastos, Ny sua conselheira, integração Uber e 99, rotas e navegação e financeiro automático." style="display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 0 40px rgba(250,204,21,.25)">
 </div></section>
 
 <div class="wrap"><footer>
