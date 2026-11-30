@@ -29,7 +29,7 @@ li{margin:6px 0}
   <div class="top"><a class="brand" href="/">Color<b>Drive</b></a><a href="/">← Voltar ao site</a></div>
 
   <h1>Política de Privacidade</h1>
-  <p class="upd">Última atualização: 27 de novembro de 2026</p>
+  <p class="upd">Última atualização: 30 de novembro de 2026</p>
 
   <h2>Quem somos</h2>
   <p>O ColorDrive é um aplicativo para motoristas de aplicativo, desenvolvido por Anderson de Castro ("nós"). Contato: WhatsApp <a href="https://wa.me/5551982318554">(51) 98231-8554</a>.</p>
@@ -42,6 +42,9 @@ li{margin:6px 0}
     <li>Conteúdo da tela dos apps Uber Motorista e 99 Motorista: valor, tempos, distâncias, endereços de embarque e desembarque, nota e número de corridas do passageiro. A leitura é feita pelo serviço de Acessibilidade do Android e, quando necessário, por reconhecimento de texto (OCR) em uma imagem da tela feita no próprio aparelho.</li>
     <li>Histórico de ofertas, guardado apenas no aparelho, para montar o histórico, o radar de horários, o mapa de calor e as dicas da conselheira. Os prints guardados no aparelho mostram somente o quadro do card da oferta, nunca o resto da tela. <b>Depois de 24 horas, o app apaga sozinho do aparelho os endereços completos, os prints, a posição do motorista e o texto lido da tela.</b> Ficam apenas os números da corrida (valor, km, tempo) e o bairro, para o histórico, o radar e o mapa de calor continuarem funcionando.</li>
     <li>Anotações que o motorista escrever sobre um local.</li>
+    <li><b>Listas de ganhos e da Carteira (opcional, desligado de fábrica):</b> se o motorista ligar "Ler as listas da Uber, da 99 e da Carteira", o app lê, pela Acessibilidade, a tela de ganhos/viagens do Uber Motorista e do 99 Motorista (valor, dia, hora e km de cada corrida) e a lista de transações da Carteira do Google (local, valor e dia de cada compra), só para sugerir lançamentos na aba Financeiro. Nada é lançado sem o motorista conferir e confirmar.</li>
+    <li><b>Avisos de compra (opcional):</b> se o motorista der ao app o "Acesso a notificações" do Android, o app olha os avisos que chegam no aparelho e aproveita apenas os que parecem compra ou pagamento (valor, local e hora), para sugerir gastos na aba Financeiro. Avisos que não são compra são ignorados e não ficam guardados. Pode ser desligado a qualquer momento nas configurações do Android.</li>
+    <li><b>Adaptador OBD do carro (opcional):</b> se o motorista escolher um adaptador OBD2 por Bluetooth, o app lê do carro a velocidade, o giro, a temperatura, o nível de combustível, a tensão da bateria e as luzes de aviso, para o painel e para o cálculo de consumo. Esses dados ficam só no aparelho. O app pede a permissão de Bluetooth só para isso.</li>
     <li>Ganhos e gastos lançados pelo próprio motorista na aba "Gastos" (valores, categorias, km, horas, litros, km do painel, datas e observações). Ficam só no aparelho e não são apagados pela limpeza de 24 horas, porque são lançamentos do motorista e não dados de passageiros.</li>
     <li>Identificador do aparelho: um código derivado do aparelho, usado só para validar a licença. Ele não identifica a pessoa.</li>
   </ul>
@@ -54,7 +57,7 @@ li{margin:6px 0}
     <li>Não temos servidor próprio que receba os seus dados.</li>
     <li>Não vendemos nem compartilhamos dados com anunciantes. Não há anúncios.</li>
     <li>Não coletamos nome, CPF, e-mail nem senhas.</li>
-    <li>Não lemos mensagens, e-mails ou outros aplicativos além do Uber Motorista e do 99 Motorista.</li>
+    <li>Não lemos mensagens nem e-mails. Além do Uber Motorista e do 99 Motorista, o app só lê a lista de transações da Carteira do Google e os avisos de compra, e apenas se o motorista ligar essas opções.</li>
   </ul>
 
   <h2>Onde ficam os dados</h2>
@@ -71,8 +74,11 @@ li{margin:6px 0}
   <p>O site colordrive.com.br é hospedado no GitHub Pages, que pode registrar dados técnicos de acesso, como o endereço IP. O site carrega fontes do Google Fonts. Não usamos cookies de publicidade nem ferramentas de análise no site.</p>
 
   <h2>Acessibilidade do Android</h2>
-  <p>O serviço de Acessibilidade é usado apenas para ler o texto exibido nas ofertas de corrida dos pacotes com.ubercab.driver e com.app99.driver. Ele não executa cliques, gestos, aceites ou recusas nos outros aplicativos, não lê senhas e não envia essas informações a nenhum servidor nosso. Você pode desligá-lo quando quiser em Configurações &gt; Acessibilidade.</p>
+  <p>O serviço de Acessibilidade é usado para ler o texto exibido nas ofertas de corrida dos pacotes com.ubercab.driver e com.app99.driver e, se o motorista ligar a leitura das listas, as telas de ganhos desses dois aplicativos e a lista de transações da Carteira do Google (com.google.android.apps.walletnfcrel). Ele não executa cliques, gestos, aceites ou recusas nos outros aplicativos, não lê senhas e não envia essas informações a nenhum servidor nosso. Você pode desligá-lo quando quiser em Configurações &gt; Acessibilidade.</p>
   <p><b>Pausa para o banco:</b> alguns bancos não abrem enquanto um serviço de acessibilidade está ligado. Para isso, o serviço também observa <b>qual aplicativo de banco ou carteira digital está aberto</b> (pelo nome do aplicativo ou da janela), sem ler nada do que aparece na tela do banco. Ao perceber o banco, o ColorDrive desliga a própria acessibilidade e mostra uma notificação pedindo para religá-la depois. Isso pode ser desligado em Configurações do app &gt; "Pausar sozinho ao abrir app de banco". O app pede permissão de notificação só para esse aviso.</p>
+
+  <h2>Assistente Ny e voz</h2>
+  <p>As respostas da assistente Ny são calculadas no próprio aparelho, com os números do app. Quando o motorista pede para ouvir, o texto da resposta é falado pelo mecanismo de voz instalado no Android (por exemplo, o do Google), que pode usar a internet conforme a política dele. O ColorDrive não envia as perguntas nem as respostas a servidor nosso.</p>
 
   <h2>Seus direitos (LGPD)</h2>
   <p>Você pode pedir informações, correção ou exclusão de qualquer dado que tenhamos sobre você pelo contato acima. Como os dados ficam só no seu aparelho, você mesmo pode apagá-los a qualquer momento.</p>
