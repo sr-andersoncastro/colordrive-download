@@ -241,6 +241,51 @@ footer img{height:70px;width:auto;display:block;margin-bottom:12px}
 @media (max-width:980px){.apps{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:560px){.apps{grid-template-columns:repeat(2,1fr);gap:14px}}
 </style>
+<style>
+/* ===== Carrossel 3D ColorDrive (imagens da frente) ===== */
+.cd-wrap{position:relative;max-width:1240px;margin:22px auto 0;padding:46px 16px 10px;overflow-x:clip;--cd-c:#22C55E}
+.cd-smoke{position:absolute;inset:0;pointer-events:none}
+.cd-puff{position:absolute;width:340px;height:340px;border-radius:50%;filter:blur(64px);opacity:.5;mix-blend-mode:screen;animation:cd-drift 14s ease-in-out infinite alternate}
+.cd-p1{left:2%;top:6%;background:radial-gradient(circle,#22C55E 0%,transparent 65%)}
+.cd-p2{right:0%;top:0%;background:radial-gradient(circle,#FBBF24 0%,transparent 65%);animation-delay:-4s}
+.cd-p3{left:22%;bottom:-6%;background:radial-gradient(circle,#EF4444 0%,transparent 65%);animation-delay:-8s}
+.cd-p4{right:18%;bottom:2%;background:radial-gradient(circle,#FF9F1C 0%,transparent 65%);animation-delay:-2s}
+.cd-p5{left:44%;top:-4%;background:radial-gradient(circle,#00D2FF 0%,transparent 65%);animation-delay:-6s}
+@keyframes cd-drift{from{transform:translate(0,0) scale(1)}to{transform:translate(46px,26px) scale(1.18)}}
+.cd-stage{position:relative;height:620px;perspective:1300px;display:flex;align-items:center;justify-content:center;touch-action:pan-y;cursor:grab}
+.cd-stage:active{cursor:grabbing}
+.cd-glow{position:absolute;left:50%;top:50%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,var(--cd-c) 0%,transparent 62%);opacity:.34;filter:blur(30px);transition:background 1s ease;pointer-events:none}
+.cd-ring{position:relative;width:280px;height:350px;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.22,.8,.24,1);will-change:transform}
+.cd-ring.cd-drag{transition:none}
+.cd-item{position:absolute;inset:0;margin:0;border-radius:18px;background:#0B1220;border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 44px rgba(0,0,0,.55);transform-style:preserve-3d;transform:rotateY(calc(var(--i)*51.4286deg)) translateZ(380px)}
+.cd-face{position:absolute;inset:0;border-radius:18px;overflow:hidden;backface-visibility:hidden;transition:filter .8s ease}
+.cd-front{background:#0B1220}
+.cd-back{transform:rotateY(180deg);background:radial-gradient(circle at 50% 38%,var(--cd-c),#0B1220 78%);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:22px;letter-spacing:.02em}
+.cd-item:not(.is-front) .cd-face{filter:brightness(.45) saturate(.85)}
+.cd-item.is-front{box-shadow:0 0 0 2px var(--cd-c),0 26px 70px -12px var(--cd-c),0 30px 60px rgba(0,0,0,.65)}
+.cd-face img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover}
+.cd-face img.cd-fit-contain{object-fit:contain}
+.cd-bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(22px) brightness(.75) saturate(1.25);transform:scale(1.18)}
+.cd-caption{text-align:center;margin:26px auto 0;max-width:640px;color:#C7CFDB;font-size:18px;min-height:56px}
+.cd-caption b{display:block;color:#fff;font-size:21px;margin-bottom:2px}
+.cd-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px auto 0;flex-wrap:wrap}
+.cd-arrow{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.cd-arrow:hover{border-color:var(--gold,#FBBF24)}
+.cd-dots{display:flex;gap:8px}
+.cd-dot{width:11px;height:11px;border-radius:50%;border:0;background:rgba(255,255,255,.28);cursor:pointer;padding:0}
+.cd-dot.on{background:var(--cd-c);transform:scale(1.25)}
+.cd-pause{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  .cd-wrap{padding-top:30px}
+  .cd-stage{height:460px;perspective:850px}
+  .cd-ring{width:200px;height:250px}
+  .cd-item{transform:rotateY(calc(var(--i)*51.4286deg)) translateZ(250px)}
+  .cd-glow{width:380px;height:380px}
+  .cd-puff{width:220px;height:220px;filter:blur(48px)}
+  .cd-caption{font-size:16px}
+  .cd-caption b{font-size:19px}
+}
+</style>
 </head><body>
 
 <div class="wrap">
@@ -264,21 +309,130 @@ footer img{height:70px;width:auto;display:block;margin-bottom:12px}
   <h2 style="margin:0 0 6px">Direto da tela, na hora da oferta.</h2>
   <p class="lead2" style="margin:0 auto">Verde aceita, vermelho passa, dourado é sorte grande. Você só bate o olho.</p>
 </div>
-<div class="ecotop" style="max-width:1240px;margin:22px auto 0">
-    <picture>
-      <source media="(max-width:760px)" srcset="img/cards-cores-vertical.webp" width="1199" height="1312">
-      <img src="img/cards-cores.webp" width="1672" height="941" alt="Os cards do ColorDrive com a Ny: vermelho (Horrível), verde (Essa dá pra ir), dourado (Tocou a boa) e laranja (Quem sabe), por cima da oferta da 99. Endereços borrados." class="ecoimg" style="display:block;width:100%;height:auto">
-    </picture>
+<div class="cd-wrap" id="cdCarousel">
+  <div class="cd-smoke" aria-hidden="true"><i class="cd-puff cd-p1"></i><i class="cd-puff cd-p2"></i><i class="cd-puff cd-p3"></i><i class="cd-puff cd-p4"></i><i class="cd-puff cd-p5"></i></div>
+  <div class="cd-stage" id="cdStage">
+    <div class="cd-glow" aria-hidden="true"></div>
+    <div class="cd-ring" id="cdRing">
+      <figure class="cd-item" style="--i:0;--cd-c:#22C55E" data-name="Os cards do ColorDrive" data-desc="Verde aceita, vermelho passa, dourado é sorte grande. Você só bate o olho.">
+        <span class="cd-face cd-front"><img src="img/cards-cores-vertical.webp" width="1199" height="1312" alt="Os cards do ColorDrive com a Ny: vermelho (Horrível), verde (Essa dá pra ir), dourado (Tocou a boa) e laranja (Quem sabe), por cima da oferta da 99. Endereços borrados."></span>
+        <span class="cd-face cd-back"><b>ColorDrive</b></span>
+      </figure>
+      <figure class="cd-item" style="--i:1;--cd-c:#FBBF24" data-name="O ecossistema completo" data-desc="Da leitura da oferta até o fim do mês, nove partes trabalham juntas para você rodar e lucrar mais.">
+        <span class="cd-face cd-front"><span class="cd-bg" style="background-image:url(img/ecossistema.webp)"></span><img src="img/ecossistema.webp" width="1448" height="1086" class="cd-fit-contain" alt="ColorDrive, o ecossistema completo do motorista de aplicativo: análise de corridas, radar de oportunidades, histórico de ofertas, painel do veículo (OBD), controle de ganhos e gastos, Ny sua conselheira, integração Uber, 99 e inDrive, automação de corridas, rotas e navegação e financeiro automático."></span>
+        <span class="cd-face cd-back"><b>ColorDrive</b></span>
+      </figure>
+      <figure class="cd-item" style="--i:2;--cd-c:#EF4444" data-name="Painel do carro" data-desc="Seu celular vira o painel do carro, com adaptador OBD (ELM327).">
+        <span class="cd-face cd-front"><img src="img/painel-do-carro.webp" width="1080" height="1350" alt="Painel do carro no celular com velocidade, giro, tanque, temperatura, bateria e consumo médio, feito pelo ColorDrive com adaptador OBD"></span>
+        <span class="cd-face cd-back"><b>ColorDrive</b></span>
+      </figure>
+      <figure class="cd-item" style="--i:3;--cd-c:#FF9F1C" data-name="Radar de oportunidades" data-desc="As melhores horas e os melhores bairros do seu dia.">
+        <span class="cd-face cd-front"><img src="img/radar-melhores-horas.webp" width="1080" height="1350" alt="Radar de oportunidades do ColorDrive com as melhores horas e os melhores bairros para rodar"></span>
+        <span class="cd-face cd-back"><b>ColorDrive</b></span>
+      </figure>
+      <figure class="cd-item" style="--i:4;--cd-c:#00D2FF" data-name="Financeiro" data-desc="Ganhos, combustível, manutenção e gastos. Veja o lucro por km e por hora.">
+        <span class="cd-face cd-front"><img src="img/financeiro.webp" width="1080" height="1350" alt="Tela Financeiro do ColorDrive com ganhos, gastos e lucro do mês"></span>
+        <span class="cd-face cd-back"><b>ColorDrive</b></span>
+      </figure>
+      <figure class="cd-item" style="--i:5;--cd-c:#00F076" data-name="Histórico colorido" data-desc="Toda oferta guardada, com ganho por km, por hora e por minuto.">
+        <span class="cd-face cd-front"><img src="img/historico-de-ofertas.webp" width="1080" height="1350" alt="Histórico de ofertas do ColorDrive com cores verde, amarela e vermelha para cada corrida do Uber e da 99"></span>
+        <span class="cd-face cd-back"><b>ColorDrive</b></span>
+      </figure>
+      <figure class="cd-item" style="--i:6;--cd-c:#FFD400" data-name="Do seu jeito" data-desc="Escolha o que aparece no card e defina a sua meta de R$/km.">
+        <span class="cd-face cd-front"><img src="img/configuracoes.webp" width="1080" height="1350" alt="Configurações do ColorDrive para escolher o que aparece no card e definir a meta de reais por km"></span>
+        <span class="cd-face cd-back"><b>ColorDrive</b></span>
+      </figure>
+    </div>
+  </div>
+  <p class="cd-caption"><b id="cdCapName">Os cards do ColorDrive</b><span id="cdCapDesc">Verde aceita, vermelho passa, dourado é sorte grande. Você só bate o olho.</span></p>
+  <div class="cd-controls">
+    <button class="cd-arrow" id="cdPrev" type="button" aria-label="Imagem anterior">&#8249;</button>
+    <div class="cd-dots" id="cdDots" aria-label="Escolher imagem"></div>
+    <button class="cd-arrow" id="cdNext" type="button" aria-label="Próxima imagem">&#8250;</button>
+    <button class="cd-pause" id="cdPause" type="button">&#9208; Pausar o giro</button>
+  </div>
 </div>
+<script>
+(function(){'use strict';
+var wrap=document.getElementById('cdCarousel');if(!wrap)return;
+var stage=document.getElementById('cdStage'),ring=document.getElementById('cdRing');
+var items=Array.prototype.slice.call(ring.querySelectorAll('.cd-item'));
+var capName=document.getElementById('cdCapName'),capDesc=document.getElementById('cdCapDesc');
+var dotsEl=document.getElementById('cdDots'),pauseBtn=document.getElementById('cdPause');
+var n=items.length,step=360/n,rot=0,front=0,timer=null,paused=false,dragging=false;
+var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduceMotion){paused=true;}
+var dots=items.map(function(_,i){
+  var b=document.createElement('button');
+  b.className='cd-dot';b.type='button';b.setAttribute('aria-label','Mostrar: '+items[i].getAttribute('data-name'));
+  b.addEventListener('click',function(){goTo(i);restart();});
+  dotsEl.appendChild(b);return b;
+});
+function normFront(){return ((-Math.round(rot/step))%n+n)%n;}
+function render(){
+  ring.style.transform='rotateY('+rot+'deg)';
+  front=normFront();
+  items.forEach(function(it,i){
+    it.classList.toggle('is-front',i===front);
+    dots[i].classList.toggle('on',i===front);
+  });
+  var c=items[front].getAttribute('data-name'),d=items[front].getAttribute('data-desc');
+  var col=items[front].style.getPropertyValue('--cd-c')||'#22C55E';
+  capName.textContent=c;capDesc.textContent=d;
+  wrap.style.setProperty('--cd-c',col);
+}
+function next(){rot-=step;render();}
+function prev(){rot+=step;render();}
+function goTo(i){
+  var delta=(i-front+n)%n;if(delta>n/2)delta-=n;
+  rot-=delta*step;render();
+}
+function start(){if(timer||paused)return;timer=setInterval(next,3400);}
+function stop(){if(timer){clearInterval(timer);timer=null;}}
+function restart(){stop();start();}
+document.getElementById('cdNext').addEventListener('click',function(){next();restart();});
+document.getElementById('cdPrev').addEventListener('click',function(){prev();restart();});
+pauseBtn.addEventListener('click',function(){
+  paused=!paused;
+  pauseBtn.innerHTML=paused?'&#9654; Continuar o giro':'&#9208; Pausar o giro';
+  if(paused)stop();else start();
+});
+stage.addEventListener('mouseenter',function(){stop();});
+stage.addEventListener('mouseleave',function(){if(!dragging)start();});
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden)stop();else if(!paused)start();
+});
+var startX=0,startRot=0,moved=0;
+stage.addEventListener('pointerdown',function(e){
+  dragging=true;moved=0;startX=e.clientX;startRot=rot;
+  ring.classList.add('cd-drag');stop();
+  try{stage.setPointerCapture(e.pointerId);}catch(_){}
+});
+stage.addEventListener('pointermove',function(e){
+  if(!dragging)return;
+  var dx=e.clientX-startX;moved=Math.max(moved,Math.abs(dx));
+  rot=startRot+dx*0.25;
+  ring.style.transform='rotateY('+rot+'deg)';
+});
+function endDrag(){
+  if(!dragging)return;
+  dragging=false;ring.classList.remove('cd-drag');
+  front=normFront();rot=-front*step;render();restart();
+}
+stage.addEventListener('pointerup',endDrag);
+stage.addEventListener('pointercancel',endDrag);
+if(paused){pauseBtn.innerHTML='&#9654; Continuar o giro';}
+render();start();
+})();
+
+</script>
 
 <div style="max-width:900px;margin:52px auto 0;padding:0 16px;text-align:center">
   <h2>E por trás de cada card, um ecossistema inteiro.</h2>
   <p class="lead2" style="margin:12px auto 0;color:#C7CFDB;font-size:19px;max-width:38em">Da leitura automática da oferta até o fim do mês, nove partes do ColorDrive trabalham juntas para você rodar e lucrar mais.</p>
 </div>
 
-<div class="ecotop" style="max-width:1100px;margin:40px auto 28px">
-    <img src="img/ecossistema.webp" width="1448" height="1086" alt="ColorDrive, o ecossistema completo do motorista de aplicativo: análise de corridas, radar de oportunidades, histórico de ofertas, painel do veículo (OBD), controle de ganhos e gastos, Ny sua conselheira, integração Uber, 99 e inDrive, automação de corridas, rotas e navegação e financeiro automático." class="ecoimg" style="display:block;width:100%;height:auto">
-  </div>
+
 
 <div class="hero">
   <div>
