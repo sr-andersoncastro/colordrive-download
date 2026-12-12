@@ -5,6 +5,6 @@
 Baixe sempre a versão mais recente:
 https://github.com/sr-andersoncastro/colordrive-download/raw/main/ColorDrive.apk
 
-Versão atual: v65.
+Versão atual: v66.
 
 Site: https://colordrive.com.br
