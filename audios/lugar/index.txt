@@ -1,0 +1,20 @@
+# Audios do caminho (curiosidades para o passageiro). tipo|nome|dados|arquivo   (ver LocalAudio.java)
+lugar|Usina do Gasômetro|Usina do Gasômetro, Porto Alegre;-30.0347,-51.2425;450|curiosidade-gasometro.mp3
+lugar|Parque da Redenção|Parque Farroupilha, Porto Alegre;-30.0372,-51.2164;550|curiosidade-redencao.mp3
+lugar|Arena do Grêmio|Arena do Grêmio, Porto Alegre;-29.9742,-51.1939;700|curiosidade-arena-gremio.mp3
+lugar|Viaduto da Borges|Viaduto Otávio Rocha, Porto Alegre;;300|curiosidade-viaduto-borges.mp3
+lugar|Ponte do Guaíba|Ponte do Guaíba, Porto Alegre;;500|curiosidade-ponte-guaiba.mp3
+cidade|Alvorada|Alvorada|curiosidade-alvorada.mp3
+# lote 2: varias curiosidades por cidade (a cada entrada na cidade toca a que tocou ha mais tempo) e lugares
+cidade|Alvorada: o nome|Alvorada|curiosidade-alvorada-nome.mp3
+cidade|Alvorada: cinema|Alvorada|curiosidade-alvorada-cinema.mp3
+lugar|Arroio Feijó (divisa Alvorada)|Arroio Feijó, Alvorada, RS;;450|curiosidade-alvorada-arroio-feijo.mp3
+cidade|Canoas: o nome|Canoas|curiosidade-canoas-nome.mp3
+cidade|Canoas: veraneio|Canoas|curiosidade-canoas-veraneio.mp3
+lugar|Praça do Avião (Canoas)|Avenida Getúlio Vargas 4992, Canoas, RS;;300|curiosidade-canoas-praca-aviao.mp3
+lugar|Cachoeirinha: o nome|Cachoeirinha, RS;-29.9511,-51.0939;3000|curiosidade-cachoeirinha-nome.mp3
+lugar|Cachoeirinha: densidade e Cruzeiro|Cachoeirinha, RS;-29.9511,-51.0939;3000|curiosidade-cachoeirinha-densidade-cruzeiro.mp3
+lugar|Mato do Júlio (Cachoeirinha)|Mato do Júlio, Cachoeirinha, RS;;500|curiosidade-cachoeirinha-mato-julio.mp3
+lugar|Igreja das Dores|Basílica Nossa Senhora das Dores, Rua dos Andradas 630, Porto Alegre;;250|curiosidade-poa-igreja-dores.mp3
+lugar|Monumento ao Laçador|Monumento ao Laçador, Porto Alegre;;350|curiosidade-poa-lacador.mp3
+lugar|Muro da Mauá|Cais Mauá, Porto Alegre;-30.0275,-51.2285;500|curiosidade-poa-muro-maua.mp3

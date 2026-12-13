@@ -1,0 +1,704 @@
+# cidade|nome do bairro (igual ao de bairros_rs.txt)|arquivo (um por linha; ate 3 audios por area contando os do motorista)
+Alvorada|Algarve|baudio/alvorada_algarve.mp3
+Alvorada|Algarve|baudio/alvorada_algarve_2.mp3
+Alvorada|Algarve|baudio/alvorada_algarve_voz3.mp3
+Alvorada|Americana / Sumaré|baudio/alvorada_americana_sumare.mp3
+Alvorada|Americana / Sumaré|baudio/alvorada_americana_sumare_2.mp3
+Alvorada|Americana / Sumaré|baudio/alvorada_americana_sumare_voz3.mp3
+Alvorada|Aparecida|baudio/alvorada_aparecida.mp3
+Alvorada|Aparecida|baudio/alvorada_aparecida_2.mp3
+Alvorada|Aparecida|baudio/alvorada_aparecida_voz3.mp3
+Alvorada|Bela Vista|baudio/alvorada_bela_vista.mp3
+Alvorada|Bela Vista|baudio/alvorada_bela_vista_2.mp3
+Alvorada|Bela Vista|baudio/alvorada_bela_vista_voz3.mp3
+Alvorada|Centro|baudio/alvorada_centro.mp3
+Alvorada|Centro|baudio/alvorada_centro_2.mp3
+Alvorada|Centro|baudio/alvorada_centro_voz3.mp3
+Alvorada|Cocão|baudio/alvorada_cocao.mp3
+Alvorada|Cocão|baudio/alvorada_cocao_2.mp3
+Alvorada|Cocão|baudio/alvorada_cocao_voz3.mp3
+Alvorada|Formosa / Maria Regina|baudio/alvorada_formosa_maria_regina.mp3
+Alvorada|Formosa / Maria Regina|baudio/alvorada_formosa_maria_regina_2.mp3
+Alvorada|Formosa / Maria Regina|baudio/alvorada_formosa_maria_regina_voz3.mp3
+Alvorada|Industrial|baudio/alvorada_industrial.mp3
+Alvorada|Industrial|baudio/alvorada_industrial_2.mp3
+Alvorada|Industrial|baudio/alvorada_industrial_voz3.mp3
+Alvorada|Intersul|baudio/alvorada_intersul.mp3
+Alvorada|Intersul|baudio/alvorada_intersul_2.mp3
+Alvorada|Intersul|baudio/alvorada_intersul_voz3.mp3
+Alvorada|Piratini|baudio/alvorada_piratini.mp3
+Alvorada|Piratini|baudio/alvorada_piratini_2.mp3
+Alvorada|Piratini|baudio/alvorada_piratini_voz3.mp3
+Alvorada|Umbu|baudio/alvorada_umbu.mp3
+Alvorada|Umbu|baudio/alvorada_umbu_2.mp3
+Alvorada|Umbu|baudio/alvorada_umbu_voz3.mp3
+Araricá|Azaléia|baudio/ararica_azaleia.mp3
+Araricá|Azaléia|baudio/ararica_azaleia_voz2.mp3
+Araricá|Campo da Brazina|baudio/ararica_campo_da_brazina.mp3
+Araricá|Campo da Brazina|baudio/ararica_campo_da_brazina_voz2.mp3
+Araricá|Centro|baudio/ararica_centro.mp3
+Araricá|Centro|baudio/ararica_centro_voz2.mp3
+Araricá|Emancipação|baudio/ararica_emancipacao.mp3
+Araricá|Emancipação|baudio/ararica_emancipacao_voz2.mp3
+Araricá|Imperatriz|baudio/ararica_imperatriz.mp3
+Araricá|Imperatriz|baudio/ararica_imperatriz_voz2.mp3
+Araricá|da Canoa|baudio/ararica_da_canoa.mp3
+Araricá|da Canoa|baudio/ararica_da_canoa_voz2.mp3
+Araricá|da Estação|baudio/ararica_da_estacao.mp3
+Araricá|da Estação|baudio/ararica_da_estacao_voz2.mp3
+Araricá|da Integração|baudio/ararica_da_integracao.mp3
+Araricá|da Integração|baudio/ararica_da_integracao_voz2.mp3
+Arroio dos Ratos|Alto da Bela Vista|baudio/arroio_dos_ratos_alto_da_bela_vista.mp3
+Arroio dos Ratos|Alto da Bela Vista|baudio/arroio_dos_ratos_alto_da_bela_vista_voz2.mp3
+Arroio dos Ratos|Atafona|baudio/arroio_dos_ratos_atafona.mp3
+Arroio dos Ratos|Atafona|baudio/arroio_dos_ratos_atafona_voz2.mp3
+Arroio dos Ratos|Centro|baudio/arroio_dos_ratos_centro.mp3
+Arroio dos Ratos|Centro|baudio/arroio_dos_ratos_centro_voz2.mp3
+Arroio dos Ratos|Collovini|baudio/arroio_dos_ratos_collovini.mp3
+Arroio dos Ratos|Collovini|baudio/arroio_dos_ratos_collovini_voz2.mp3
+Arroio dos Ratos|Liberal|baudio/arroio_dos_ratos_liberal.mp3
+Arroio dos Ratos|Liberal|baudio/arroio_dos_ratos_liberal_voz2.mp3
+Arroio dos Ratos|Nossa Senhora Aparecida|baudio/arroio_dos_ratos_nossa_senhora_aparecida.mp3
+Arroio dos Ratos|Nossa Senhora Aparecida|baudio/arroio_dos_ratos_nossa_senhora_aparecida_voz2.mp3
+Arroio dos Ratos|Poço Três|baudio/arroio_dos_ratos_poco_tres.mp3
+Arroio dos Ratos|Poço Três|baudio/arroio_dos_ratos_poco_tres_voz2.mp3
+Arroio dos Ratos|Princesa Isabel|baudio/arroio_dos_ratos_princesa_isabel.mp3
+Arroio dos Ratos|Princesa Isabel|baudio/arroio_dos_ratos_princesa_isabel_voz2.mp3
+Arroio dos Ratos|Santa Bárbara|baudio/arroio_dos_ratos_santa_barbara.mp3
+Arroio dos Ratos|Santa Bárbara|baudio/arroio_dos_ratos_santa_barbara_voz2.mp3
+Arroio dos Ratos|Vila Doze|baudio/arroio_dos_ratos_vila_doze.mp3
+Arroio dos Ratos|Vila Doze|baudio/arroio_dos_ratos_vila_doze_voz2.mp3
+Arroio dos Ratos|Vila Ferraz|baudio/arroio_dos_ratos_vila_ferraz.mp3
+Arroio dos Ratos|Vila Ferraz|baudio/arroio_dos_ratos_vila_ferraz_voz2.mp3
+Arroio dos Ratos|Vila Garcia|baudio/arroio_dos_ratos_vila_garcia.mp3
+Arroio dos Ratos|Vila Garcia|baudio/arroio_dos_ratos_vila_garcia_voz2.mp3
+Arroio dos Ratos|Vila Pinho|baudio/arroio_dos_ratos_vila_pinho.mp3
+Arroio dos Ratos|Vila Pinho|baudio/arroio_dos_ratos_vila_pinho_voz2.mp3
+Arroio dos Ratos|dos Estados|baudio/arroio_dos_ratos_dos_estados.mp3
+Arroio dos Ratos|dos Estados|baudio/arroio_dos_ratos_dos_estados_voz2.mp3
+Canoas|Brigadeira|baudio/canoas_brigadeira.mp3
+Canoas|Brigadeira|baudio/canoas_brigadeira_voz2.mp3
+Canoas|Centro|baudio/canoas_centro.mp3
+Canoas|Centro|baudio/canoas_centro_voz2.mp3
+Canoas|Estância Velha|baudio/canoas_estancia_velha.mp3
+Canoas|Estância Velha|baudio/canoas_estancia_velha_voz2.mp3
+Canoas|Fátima|baudio/canoas_fatima.mp3
+Canoas|Fátima|baudio/canoas_fatima_voz2.mp3
+Canoas|Guajuviras|baudio/canoas_guajuviras.mp3
+Canoas|Guajuviras|baudio/canoas_guajuviras_voz2.mp3
+Canoas|Harmonia|baudio/canoas_harmonia.mp3
+Canoas|Harmonia|baudio/canoas_harmonia_voz2.mp3
+Canoas|Igara|baudio/canoas_igara.mp3
+Canoas|Igara|baudio/canoas_igara_voz2.mp3
+Canoas|Ilha das Graças|baudio/canoas_ilha_das_gracas.mp3
+Canoas|Ilha das Graças|baudio/canoas_ilha_das_gracas_voz2.mp3
+Canoas|Industrial|baudio/canoas_industrial.mp3
+Canoas|Industrial|baudio/canoas_industrial_voz2.mp3
+Canoas|Marechal Rondon|baudio/canoas_marechal_rondon.mp3
+Canoas|Marechal Rondon|baudio/canoas_marechal_rondon_voz2.mp3
+Canoas|Mathias Velho|baudio/canoas_mathias_velho.mp3
+Canoas|Mathias Velho|baudio/canoas_mathias_velho_voz2.mp3
+Canoas|Mato Grande|baudio/canoas_mato_grande.mp3
+Canoas|Mato Grande|baudio/canoas_mato_grande_voz2.mp3
+Canoas|Niterói|baudio/canoas_niteroi.mp3
+Canoas|Niterói|baudio/canoas_niteroi_voz2.mp3
+Canoas|Nossa Senhora das Graças|baudio/canoas_nossa_senhora_das_gracas.mp3
+Canoas|Nossa Senhora das Graças|baudio/canoas_nossa_senhora_das_gracas_voz2.mp3
+Canoas|Olaria|baudio/canoas_olaria.mp3
+Canoas|Olaria|baudio/canoas_olaria_voz2.mp3
+Canoas|Rio Branco|baudio/canoas_rio_branco.mp3
+Canoas|Rio Branco|baudio/canoas_rio_branco_voz2.mp3
+Canoas|São José|baudio/canoas_sao_jose.mp3
+Canoas|São José|baudio/canoas_sao_jose_voz2.mp3
+Canoas|São Luís|baudio/canoas_sao_luis.mp3
+Canoas|São Luís|baudio/canoas_sao_luis_voz2.mp3
+Capela de Santana|Bosque de Capela|baudio/capela_de_santana_bosque_de_capela.mp3
+Capela de Santana|Bosque de Capela|baudio/capela_de_santana_bosque_de_capela_voz2.mp3
+Capela de Santana|Centro|baudio/capela_de_santana_centro.mp3
+Capela de Santana|Centro|baudio/capela_de_santana_centro_voz2.mp3
+Capela de Santana|Estação|baudio/capela_de_santana_estacao.mp3
+Capela de Santana|Estação|baudio/capela_de_santana_estacao_voz2.mp3
+Capela de Santana|Imigrantes|baudio/capela_de_santana_imigrantes.mp3
+Capela de Santana|Imigrantes|baudio/capela_de_santana_imigrantes_voz2.mp3
+Capela de Santana|Parque Primavera|baudio/capela_de_santana_parque_primavera.mp3
+Capela de Santana|Parque Primavera|baudio/capela_de_santana_parque_primavera_voz2.mp3
+Capela de Santana|Progresso|baudio/capela_de_santana_progresso.mp3
+Capela de Santana|Progresso|baudio/capela_de_santana_progresso_voz2.mp3
+Capela de Santana|São Lucas|baudio/capela_de_santana_sao_lucas.mp3
+Capela de Santana|São Lucas|baudio/capela_de_santana_sao_lucas_voz2.mp3
+Charqueadas|Beira Rio|baudio/charqueadas_beira_rio.mp3
+Charqueadas|Beira Rio|baudio/charqueadas_beira_rio_voz2.mp3
+Charqueadas|Centro|baudio/charqueadas_centro.mp3
+Charqueadas|Centro|baudio/charqueadas_centro_voz2.mp3
+Charqueadas|Colônia Penal|baudio/charqueadas_colonia_penal.mp3
+Charqueadas|Colônia Penal|baudio/charqueadas_colonia_penal_voz2.mp3
+Charqueadas|Cruz de Malta|baudio/charqueadas_cruz_de_malta.mp3
+Charqueadas|Cruz de Malta|baudio/charqueadas_cruz_de_malta_voz2.mp3
+Charqueadas|Orvisa|baudio/charqueadas_orvisa.mp3
+Charqueadas|Orvisa|baudio/charqueadas_orvisa_voz2.mp3
+Charqueadas|Otília|baudio/charqueadas_otilia.mp3
+Charqueadas|Otília|baudio/charqueadas_otilia_voz2.mp3
+Charqueadas|Parque Santa Fé|baudio/charqueadas_parque_santa_fe.mp3
+Charqueadas|Parque Santa Fé|baudio/charqueadas_parque_santa_fe_voz2.mp3
+Charqueadas|Parque dos Coqueiros|baudio/charqueadas_parque_dos_coqueiros.mp3
+Charqueadas|Parque dos Coqueiros|baudio/charqueadas_parque_dos_coqueiros_voz2.mp3
+Charqueadas|Piratini|baudio/charqueadas_piratini.mp3
+Charqueadas|Piratini|baudio/charqueadas_piratini_voz2.mp3
+Charqueadas|Santo Antônio|baudio/charqueadas_santo_antonio.mp3
+Charqueadas|Santo Antônio|baudio/charqueadas_santo_antonio_voz2.mp3
+Charqueadas|Sul América|baudio/charqueadas_sul_america.mp3
+Charqueadas|Sul América|baudio/charqueadas_sul_america_voz2.mp3
+Charqueadas|São Miguel|baudio/charqueadas_sao_miguel.mp3
+Charqueadas|São Miguel|baudio/charqueadas_sao_miguel_voz2.mp3
+Charqueadas|Vila Rosa|baudio/charqueadas_vila_rosa.mp3
+Charqueadas|Vila Rosa|baudio/charqueadas_vila_rosa_voz2.mp3
+Dois Irmãos|Becker|baudio/dois_irmaos_becker.mp3
+Dois Irmãos|Becker|baudio/dois_irmaos_becker_voz2.mp3
+Dois Irmãos|Beira Rio|baudio/dois_irmaos_beira_rio.mp3
+Dois Irmãos|Beira Rio|baudio/dois_irmaos_beira_rio_voz2.mp3
+Dois Irmãos|Centro|baudio/dois_irmaos_centro.mp3
+Dois Irmãos|Centro|baudio/dois_irmaos_centro_voz2.mp3
+Dois Irmãos|Floresta|baudio/dois_irmaos_floresta.mp3
+Dois Irmãos|Floresta|baudio/dois_irmaos_floresta_voz2.mp3
+Dois Irmãos|Industrial|baudio/dois_irmaos_industrial.mp3
+Dois Irmãos|Industrial|baudio/dois_irmaos_industrial_voz2.mp3
+Dois Irmãos|Portal da Serra|baudio/dois_irmaos_portal_da_serra.mp3
+Dois Irmãos|Portal da Serra|baudio/dois_irmaos_portal_da_serra_voz2.mp3
+Dois Irmãos|Primavera|baudio/dois_irmaos_primavera.mp3
+Dois Irmãos|Primavera|baudio/dois_irmaos_primavera_voz2.mp3
+Dois Irmãos|Sete de Setembro|baudio/dois_irmaos_sete_de_setembro.mp3
+Dois Irmãos|Sete de Setembro|baudio/dois_irmaos_sete_de_setembro_voz2.mp3
+Dois Irmãos|São João|baudio/dois_irmaos_sao_joao.mp3
+Dois Irmãos|São João|baudio/dois_irmaos_sao_joao_voz2.mp3
+Dois Irmãos|São Miguel|baudio/dois_irmaos_sao_miguel.mp3
+Dois Irmãos|São Miguel|baudio/dois_irmaos_sao_miguel_voz2.mp3
+Dois Irmãos|São Pedro|baudio/dois_irmaos_sao_pedro.mp3
+Dois Irmãos|São Pedro|baudio/dois_irmaos_sao_pedro_voz2.mp3
+Dois Irmãos|União|baudio/dois_irmaos_uniao.mp3
+Dois Irmãos|União|baudio/dois_irmaos_uniao_voz2.mp3
+Dois Irmãos|Vale Verde|baudio/dois_irmaos_vale_verde.mp3
+Dois Irmãos|Vale Verde|baudio/dois_irmaos_vale_verde_voz2.mp3
+Dois Irmãos|Vila Rosa|baudio/dois_irmaos_vila_rosa.mp3
+Dois Irmãos|Vila Rosa|baudio/dois_irmaos_vila_rosa_voz2.mp3
+Eldorado do Sul|Bom Retiro|baudio/eldorado_do_sul_bom_retiro.mp3
+Eldorado do Sul|Bom Retiro|baudio/eldorado_do_sul_bom_retiro_voz2.mp3
+Eldorado do Sul|Centro|baudio/eldorado_do_sul_centro.mp3
+Eldorado do Sul|Centro|baudio/eldorado_do_sul_centro_voz2.mp3
+Eldorado do Sul|Centro Novo|baudio/eldorado_do_sul_centro_novo.mp3
+Eldorado do Sul|Centro Novo|baudio/eldorado_do_sul_centro_novo_voz2.mp3
+Eldorado do Sul|Chácara|baudio/eldorado_do_sul_chacara.mp3
+Eldorado do Sul|Chácara|baudio/eldorado_do_sul_chacara_voz2.mp3
+Eldorado do Sul|Cidade Verde|baudio/eldorado_do_sul_cidade_verde.mp3
+Eldorado do Sul|Cidade Verde|baudio/eldorado_do_sul_cidade_verde_voz2.mp3
+Eldorado do Sul|Industrial|baudio/eldorado_do_sul_industrial.mp3
+Eldorado do Sul|Industrial|baudio/eldorado_do_sul_industrial_voz2.mp3
+Eldorado do Sul|Itaí|baudio/eldorado_do_sul_itai.mp3
+Eldorado do Sul|Itaí|baudio/eldorado_do_sul_itai_voz2.mp3
+Eldorado do Sul|Loteamento Popular|baudio/eldorado_do_sul_loteamento_popular.mp3
+Eldorado do Sul|Loteamento Popular|baudio/eldorado_do_sul_loteamento_popular_voz2.mp3
+Eldorado do Sul|Medianeira|baudio/eldorado_do_sul_medianeira.mp3
+Eldorado do Sul|Medianeira|baudio/eldorado_do_sul_medianeira_voz2.mp3
+Eldorado do Sul|Parque Eldorado 1|baudio/eldorado_do_sul_parque_eldorado_1.mp3
+Eldorado do Sul|Parque Eldorado 1|baudio/eldorado_do_sul_parque_eldorado_1_voz2.mp3
+Eldorado do Sul|Parque Eldorado 2|baudio/eldorado_do_sul_parque_eldorado_2.mp3
+Eldorado do Sul|Parque Eldorado 2|baudio/eldorado_do_sul_parque_eldorado_2_voz2.mp3
+Eldorado do Sul|Parque Eldorado 3|baudio/eldorado_do_sul_parque_eldorado_3.mp3
+Eldorado do Sul|Parque Eldorado 3|baudio/eldorado_do_sul_parque_eldorado_3_voz2.mp3
+Eldorado do Sul|Parque Eldorado 4|baudio/eldorado_do_sul_parque_eldorado_4.mp3
+Eldorado do Sul|Parque Eldorado 4|baudio/eldorado_do_sul_parque_eldorado_4_voz2.mp3
+Eldorado do Sul|Parque das Acácias Norte|baudio/eldorado_do_sul_parque_das_acacias_norte.mp3
+Eldorado do Sul|Parque das Acácias Norte|baudio/eldorado_do_sul_parque_das_acacias_norte_voz2.mp3
+Eldorado do Sul|Parque das Acácias Sul|baudio/eldorado_do_sul_parque_das_acacias_sul.mp3
+Eldorado do Sul|Parque das Acácias Sul|baudio/eldorado_do_sul_parque_das_acacias_sul_voz2.mp3
+Eldorado do Sul|Picada|baudio/eldorado_do_sul_picada.mp3
+Eldorado do Sul|Picada|baudio/eldorado_do_sul_picada_voz2.mp3
+Eldorado do Sul|Progresso|baudio/eldorado_do_sul_progresso.mp3
+Eldorado do Sul|Progresso|baudio/eldorado_do_sul_progresso_voz2.mp3
+Eldorado do Sul|Residencial Eldorado|baudio/eldorado_do_sul_residencial_eldorado.mp3
+Eldorado do Sul|Residencial Eldorado|baudio/eldorado_do_sul_residencial_eldorado_voz2.mp3
+Eldorado do Sul|Sans Souci|baudio/eldorado_do_sul_sans_souci.mp3
+Eldorado do Sul|Sans Souci|baudio/eldorado_do_sul_sans_souci_voz2.mp3
+Eldorado do Sul|Sol Nascente|baudio/eldorado_do_sul_sol_nascente.mp3
+Eldorado do Sul|Sol Nascente|baudio/eldorado_do_sul_sol_nascente_voz2.mp3
+Eldorado do Sul|Vila da Paz|baudio/eldorado_do_sul_vila_da_paz.mp3
+Eldorado do Sul|Vila da Paz|baudio/eldorado_do_sul_vila_da_paz_voz2.mp3
+Esteio|Centro|baudio/esteio_centro.mp3
+Esteio|Centro|baudio/esteio_centro_voz2.mp3
+Esteio|Industrial|baudio/esteio_industrial.mp3
+Esteio|Industrial|baudio/esteio_industrial_voz2.mp3
+Esteio|Jardim Planalto|baudio/esteio_jardim_planalto.mp3
+Esteio|Jardim Planalto|baudio/esteio_jardim_planalto_voz2.mp3
+Esteio|Liberdade|baudio/esteio_liberdade.mp3
+Esteio|Liberdade|baudio/esteio_liberdade_voz2.mp3
+Esteio|Novo Esteio|baudio/esteio_novo_esteio.mp3
+Esteio|Novo Esteio|baudio/esteio_novo_esteio_voz2.mp3
+Esteio|Olímpica|baudio/esteio_olimpica.mp3
+Esteio|Olímpica|baudio/esteio_olimpica_voz2.mp3
+Esteio|Parque Primavera|baudio/esteio_parque_primavera.mp3
+Esteio|Parque Primavera|baudio/esteio_parque_primavera_voz2.mp3
+Esteio|Primavera|baudio/esteio_primavera.mp3
+Esteio|Primavera|baudio/esteio_primavera_voz2.mp3
+Esteio|Santo Inácio|baudio/esteio_santo_inacio.mp3
+Esteio|Santo Inácio|baudio/esteio_santo_inacio_voz2.mp3
+Esteio|São José|baudio/esteio_sao_jose.mp3
+Esteio|São José|baudio/esteio_sao_jose_voz2.mp3
+Esteio|São Sebastião|baudio/esteio_sao_sebastiao.mp3
+Esteio|São Sebastião|baudio/esteio_sao_sebastiao_voz2.mp3
+Esteio|Tamandaré|baudio/esteio_tamandare.mp3
+Esteio|Tamandaré|baudio/esteio_tamandare_voz2.mp3
+Esteio|Três Marias|baudio/esteio_tres_marias.mp3
+Esteio|Três Marias|baudio/esteio_tres_marias_voz2.mp3
+Esteio|Três Portos|baudio/esteio_tres_portos.mp3
+Esteio|Três Portos|baudio/esteio_tres_portos_voz2.mp3
+Estância Velha|Bela Vista|baudio/estancia_velha_bela_vista.mp3
+Estância Velha|Bela Vista|baudio/estancia_velha_bela_vista_voz2.mp3
+Estância Velha|Campo Grande|baudio/estancia_velha_campo_grande.mp3
+Estância Velha|Campo Grande|baudio/estancia_velha_campo_grande_voz2.mp3
+Estância Velha|Centro|baudio/estancia_velha_centro.mp3
+Estância Velha|Centro|baudio/estancia_velha_centro_voz2.mp3
+Estância Velha|Colinas Verdes|baudio/estancia_velha_colinas_verdes.mp3
+Estância Velha|Colinas Verdes|baudio/estancia_velha_colinas_verdes_voz2.mp3
+Estância Velha|Encosta do Sol|baudio/estancia_velha_encosta_do_sol.mp3
+Estância Velha|Encosta do Sol|baudio/estancia_velha_encosta_do_sol_voz2.mp3
+Estância Velha|Floresta|baudio/estancia_velha_floresta.mp3
+Estância Velha|Floresta|baudio/estancia_velha_floresta_voz2.mp3
+Estância Velha|Industrial|baudio/estancia_velha_industrial.mp3
+Estância Velha|Industrial|baudio/estancia_velha_industrial_voz2.mp3
+Estância Velha|Lago Azul|baudio/estancia_velha_lago_azul.mp3
+Estância Velha|Lago Azul|baudio/estancia_velha_lago_azul_voz2.mp3
+Estância Velha|Lira|baudio/estancia_velha_lira.mp3
+Estância Velha|Lira|baudio/estancia_velha_lira_voz2.mp3
+Estância Velha|Rincão Gaúcho|baudio/estancia_velha_rincao_gaucho.mp3
+Estância Velha|Rincão Gaúcho|baudio/estancia_velha_rincao_gaucho_voz2.mp3
+Estância Velha|Rincão da Saudade|baudio/estancia_velha_rincao_da_saudade.mp3
+Estância Velha|Rincão da Saudade|baudio/estancia_velha_rincao_da_saudade_voz2.mp3
+Estância Velha|Rincão de Ilhéus|baudio/estancia_velha_rincao_de_ilheus.mp3
+Estância Velha|Rincão de Ilhéus|baudio/estancia_velha_rincao_de_ilheus_voz2.mp3
+Estância Velha|Sol Nascente|baudio/estancia_velha_sol_nascente.mp3
+Estância Velha|Sol Nascente|baudio/estancia_velha_sol_nascente_voz2.mp3
+Estância Velha|União|baudio/estancia_velha_uniao.mp3
+Estância Velha|União|baudio/estancia_velha_uniao_voz2.mp3
+Estância Velha|das Quintas|baudio/estancia_velha_das_quintas.mp3
+Estância Velha|das Quintas|baudio/estancia_velha_das_quintas_voz2.mp3
+Estância Velha|das Rosas|baudio/estancia_velha_das_rosas.mp3
+Estância Velha|das Rosas|baudio/estancia_velha_das_rosas_voz2.mp3
+Estância Velha|das Águas|baudio/estancia_velha_das_aguas.mp3
+Estância Velha|das Águas|baudio/estancia_velha_das_aguas_voz2.mp3
+Guaíba|Alegria|baudio/guaiba_alegria.mp3
+Guaíba|Alegria|baudio/guaiba_alegria_voz2.mp3
+Guaíba|Altos da Alegria|baudio/guaiba_altos_da_alegria.mp3
+Guaíba|Altos da Alegria|baudio/guaiba_altos_da_alegria_voz2.mp3
+Guaíba|Alvorada|baudio/guaiba_alvorada.mp3
+Guaíba|Alvorada|baudio/guaiba_alvorada_voz2.mp3
+Guaíba|Bom Fim|baudio/guaiba_bom_fim.mp3
+Guaíba|Bom Fim|baudio/guaiba_bom_fim_voz2.mp3
+Guaíba|Centro|baudio/guaiba_centro.mp3
+Guaíba|Centro|baudio/guaiba_centro_voz2.mp3
+Guaíba|Chaves Barcellos|baudio/guaiba_chaves_barcellos.mp3
+Guaíba|Chaves Barcellos|baudio/guaiba_chaves_barcellos_voz2.mp3
+Guaíba|Colina|baudio/guaiba_colina.mp3
+Guaíba|Colina|baudio/guaiba_colina_voz2.mp3
+Guaíba|Columbia City|baudio/guaiba_columbia_city.mp3
+Guaíba|Columbia City|baudio/guaiba_columbia_city_voz2.mp3
+Guaíba|Coronel Nassuca|baudio/guaiba_coronel_nassuca.mp3
+Guaíba|Coronel Nassuca|baudio/guaiba_coronel_nassuca_voz2.mp3
+Guaíba|Ermo|baudio/guaiba_ermo.mp3
+Guaíba|Ermo|baudio/guaiba_ermo_voz2.mp3
+Guaíba|Florida|baudio/guaiba_florida.mp3
+Guaíba|Florida|baudio/guaiba_florida_voz2.mp3
+Guaíba|Jardim Iolanda|baudio/guaiba_jardim_iolanda.mp3
+Guaíba|Jardim Iolanda|baudio/guaiba_jardim_iolanda_voz2.mp3
+Guaíba|Jardim dos Lagos|baudio/guaiba_jardim_dos_lagos.mp3
+Guaíba|Jardim dos Lagos|baudio/guaiba_jardim_dos_lagos_voz2.mp3
+Guaíba|Parque 35|baudio/guaiba_parque_35.mp3
+Guaíba|Parque 35|baudio/guaiba_parque_35_voz2.mp3
+Guaíba|Passo Fundo|baudio/guaiba_passo_fundo.mp3
+Guaíba|Passo Fundo|baudio/guaiba_passo_fundo_voz2.mp3
+Guaíba|Pedras Brancas|baudio/guaiba_pedras_brancas.mp3
+Guaíba|Pedras Brancas|baudio/guaiba_pedras_brancas_voz2.mp3
+Guaíba|Santa Rita|baudio/guaiba_santa_rita.mp3
+Guaíba|Santa Rita|baudio/guaiba_santa_rita_voz2.mp3
+Igrejinha|15 de Novembro|baudio/igrejinha_15_de_novembro.mp3
+Igrejinha|15 de Novembro|baudio/igrejinha_15_de_novembro_voz2.mp3
+Igrejinha|Bom Pastor|baudio/igrejinha_bom_pastor.mp3
+Igrejinha|Bom Pastor|baudio/igrejinha_bom_pastor_voz2.mp3
+Igrejinha|Casa de Pedra|baudio/igrejinha_casa_de_pedra.mp3
+Igrejinha|Casa de Pedra|baudio/igrejinha_casa_de_pedra_voz2.mp3
+Igrejinha|Centro|baudio/igrejinha_centro.mp3
+Igrejinha|Centro|baudio/igrejinha_centro_voz2.mp3
+Igrejinha|Figueira|baudio/igrejinha_figueira.mp3
+Igrejinha|Figueira|baudio/igrejinha_figueira_voz2.mp3
+Igrejinha|Garibaldi|baudio/igrejinha_garibaldi.mp3
+Igrejinha|Garibaldi|baudio/igrejinha_garibaldi_voz2.mp3
+Igrejinha|Industrial|baudio/igrejinha_industrial.mp3
+Igrejinha|Industrial|baudio/igrejinha_industrial_voz2.mp3
+Igrejinha|Invernada|baudio/igrejinha_invernada.mp3
+Igrejinha|Invernada|baudio/igrejinha_invernada_voz2.mp3
+Igrejinha|Lajeadinho|baudio/igrejinha_lajeadinho.mp3
+Igrejinha|Lajeadinho|baudio/igrejinha_lajeadinho_voz2.mp3
+Igrejinha|Moinho|baudio/igrejinha_moinho.mp3
+Igrejinha|Moinho|baudio/igrejinha_moinho_voz2.mp3
+Igrejinha|Pedreira|baudio/igrejinha_pedreira.mp3
+Igrejinha|Pedreira|baudio/igrejinha_pedreira_voz2.mp3
+Igrejinha|Rothmann|baudio/igrejinha_rothmann.mp3
+Igrejinha|Rothmann|baudio/igrejinha_rothmann_voz2.mp3
+Igrejinha|Saibreira|baudio/igrejinha_saibreira.mp3
+Igrejinha|Saibreira|baudio/igrejinha_saibreira_voz2.mp3
+Igrejinha|Viaduto|baudio/igrejinha_viaduto.mp3
+Igrejinha|Viaduto|baudio/igrejinha_viaduto_voz2.mp3
+Igrejinha|Vila Nova|baudio/igrejinha_vila_nova.mp3
+Igrejinha|Vila Nova|baudio/igrejinha_vila_nova_voz2.mp3
+Ivoti|Bom Jardim|baudio/ivoti_bom_jardim.mp3
+Ivoti|Bom Jardim|baudio/ivoti_bom_jardim_voz2.mp3
+Ivoti|Bom Pastor|baudio/ivoti_bom_pastor.mp3
+Ivoti|Bom Pastor|baudio/ivoti_bom_pastor_voz2.mp3
+Ivoti|Brasília|baudio/ivoti_brasilia.mp3
+Ivoti|Brasília|baudio/ivoti_brasilia_voz2.mp3
+Ivoti|Centro|baudio/ivoti_centro.mp3
+Ivoti|Centro|baudio/ivoti_centro_voz2.mp3
+Ivoti|Cidade Nova|baudio/ivoti_cidade_nova.mp3
+Ivoti|Cidade Nova|baudio/ivoti_cidade_nova_voz2.mp3
+Ivoti|Colina Verde|baudio/ivoti_colina_verde.mp3
+Ivoti|Colina Verde|baudio/ivoti_colina_verde_voz2.mp3
+Ivoti|Concórdia|baudio/ivoti_concordia.mp3
+Ivoti|Concórdia|baudio/ivoti_concordia_voz2.mp3
+Ivoti|Farroupilha|baudio/ivoti_farroupilha.mp3
+Ivoti|Farroupilha|baudio/ivoti_farroupilha_voz2.mp3
+Ivoti|Feitoria Nova|baudio/ivoti_feitoria_nova.mp3
+Ivoti|Feitoria Nova|baudio/ivoti_feitoria_nova_voz2.mp3
+Ivoti|Harmonia|baudio/ivoti_harmonia.mp3
+Ivoti|Harmonia|baudio/ivoti_harmonia_voz2.mp3
+Ivoti|Jardim Buhler|baudio/ivoti_jardim_buhler.mp3
+Ivoti|Jardim Buhler|baudio/ivoti_jardim_buhler_voz2.mp3
+Ivoti|Jardim Panorâmico|baudio/ivoti_jardim_panoramico.mp3
+Ivoti|Jardim Panorâmico|baudio/ivoti_jardim_panoramico_voz2.mp3
+Ivoti|Jardim do Alto|baudio/ivoti_jardim_do_alto.mp3
+Ivoti|Jardim do Alto|baudio/ivoti_jardim_do_alto_voz2.mp3
+Ivoti|Morada do Sol|baudio/ivoti_morada_do_sol.mp3
+Ivoti|Morada do Sol|baudio/ivoti_morada_do_sol_voz2.mp3
+Ivoti|Palmares|baudio/ivoti_palmares.mp3
+Ivoti|Palmares|baudio/ivoti_palmares_voz2.mp3
+Ivoti|Sete de Setembro|baudio/ivoti_sete_de_setembro.mp3
+Ivoti|Sete de Setembro|baudio/ivoti_sete_de_setembro_voz2.mp3
+Ivoti|São José|baudio/ivoti_sao_jose.mp3
+Ivoti|São José|baudio/ivoti_sao_jose_voz2.mp3
+Ivoti|Vinte e Cinco de Julho|baudio/ivoti_vinte_e_cinco_de_julho.mp3
+Ivoti|Vinte e Cinco de Julho|baudio/ivoti_vinte_e_cinco_de_julho_voz2.mp3
+Ivoti|Vista Alegre|baudio/ivoti_vista_alegre.mp3
+Ivoti|Vista Alegre|baudio/ivoti_vista_alegre_voz2.mp3
+Montenegro|Aeroclube|baudio/montenegro_aeroclube.mp3
+Montenegro|Aeroclube|baudio/montenegro_aeroclube_voz2.mp3
+Montenegro|Bela Vista|baudio/montenegro_bela_vista.mp3
+Montenegro|Bela Vista|baudio/montenegro_bela_vista_voz2.mp3
+Montenegro|Centenário|baudio/montenegro_centenario.mp3
+Montenegro|Centenário|baudio/montenegro_centenario_voz2.mp3
+Montenegro|Centro|baudio/montenegro_centro.mp3
+Montenegro|Centro|baudio/montenegro_centro_voz2.mp3
+Montenegro|Cinco de Maio|baudio/montenegro_cinco_de_maio.mp3
+Montenegro|Cinco de Maio|baudio/montenegro_cinco_de_maio_voz2.mp3
+Montenegro|Estação|baudio/montenegro_estacao.mp3
+Montenegro|Estação|baudio/montenegro_estacao_voz2.mp3
+Montenegro|Faxinal|baudio/montenegro_faxinal.mp3
+Montenegro|Faxinal|baudio/montenegro_faxinal_voz2.mp3
+Montenegro|Ferroviário|baudio/montenegro_ferroviario.mp3
+Montenegro|Ferroviário|baudio/montenegro_ferroviario_voz2.mp3
+Montenegro|Germano Henke|baudio/montenegro_germano_henke.mp3
+Montenegro|Germano Henke|baudio/montenegro_germano_henke_voz2.mp3
+Montenegro|Imigração|baudio/montenegro_imigracao.mp3
+Montenegro|Imigração|baudio/montenegro_imigracao_voz2.mp3
+Montenegro|Industrial|baudio/montenegro_industrial.mp3
+Montenegro|Industrial|baudio/montenegro_industrial_voz2.mp3
+Montenegro|Municipal|baudio/montenegro_municipal.mp3
+Montenegro|Municipal|baudio/montenegro_municipal_voz2.mp3
+Montenegro|Olaria|baudio/montenegro_olaria.mp3
+Montenegro|Olaria|baudio/montenegro_olaria_voz2.mp3
+Montenegro|Panorama|baudio/montenegro_panorama.mp3
+Montenegro|Panorama|baudio/montenegro_panorama_voz2.mp3
+Montenegro|Passo do Manduca|baudio/montenegro_passo_do_manduca.mp3
+Montenegro|Passo do Manduca|baudio/montenegro_passo_do_manduca_voz2.mp3
+Montenegro|Porto dos Pereiras|baudio/montenegro_porto_dos_pereiras.mp3
+Montenegro|Porto dos Pereiras|baudio/montenegro_porto_dos_pereiras_voz2.mp3
+Montenegro|Progresso|baudio/montenegro_progresso.mp3
+Montenegro|Progresso|baudio/montenegro_progresso_voz2.mp3
+Montenegro|Rui Barbosa|baudio/montenegro_rui_barbosa.mp3
+Montenegro|Rui Barbosa|baudio/montenegro_rui_barbosa_voz2.mp3
+Montenegro|Santa Rita|baudio/montenegro_santa_rita.mp3
+Montenegro|Santa Rita|baudio/montenegro_santa_rita_voz2.mp3
+Montenegro|Santo Antônio|baudio/montenegro_santo_antonio.mp3
+Montenegro|Santo Antônio|baudio/montenegro_santo_antonio_voz2.mp3
+Montenegro|Senai|baudio/montenegro_senai.mp3
+Montenegro|Senai|baudio/montenegro_senai_voz2.mp3
+Montenegro|São João|baudio/montenegro_sao_joao.mp3
+Montenegro|São João|baudio/montenegro_sao_joao_voz2.mp3
+Montenegro|São Paulo|baudio/montenegro_sao_paulo.mp3
+Montenegro|São Paulo|baudio/montenegro_sao_paulo_voz2.mp3
+Montenegro|Tanac|baudio/montenegro_tanac.mp3
+Montenegro|Tanac|baudio/montenegro_tanac_voz2.mp3
+Montenegro|Timbaúva|baudio/montenegro_timbauva.mp3
+Montenegro|Timbaúva|baudio/montenegro_timbauva_voz2.mp3
+Montenegro|Zootecnia|baudio/montenegro_zootecnia.mp3
+Montenegro|Zootecnia|baudio/montenegro_zootecnia_voz2.mp3
+Nova Hartz|Bela Vista|baudio/nova_hartz_bela_vista.mp3
+Nova Hartz|Bela Vista|baudio/nova_hartz_bela_vista_voz2.mp3
+Nova Hartz|Centro|baudio/nova_hartz_centro.mp3
+Nova Hartz|Centro|baudio/nova_hartz_centro_voz2.mp3
+Nova Hartz|Imigrantes|baudio/nova_hartz_imigrantes.mp3
+Nova Hartz|Imigrantes|baudio/nova_hartz_imigrantes_voz2.mp3
+Nova Hartz|Liberdade|baudio/nova_hartz_liberdade.mp3
+Nova Hartz|Liberdade|baudio/nova_hartz_liberdade_voz2.mp3
+Nova Hartz|Primavera|baudio/nova_hartz_primavera.mp3
+Nova Hartz|Primavera|baudio/nova_hartz_primavera_voz2.mp3
+Nova Hartz|Progresso|baudio/nova_hartz_progresso.mp3
+Nova Hartz|Progresso|baudio/nova_hartz_progresso_voz2.mp3
+Nova Hartz|Vila Nova|baudio/nova_hartz_vila_nova.mp3
+Nova Hartz|Vila Nova|baudio/nova_hartz_vila_nova_voz2.mp3
+Nova Hartz|das Rosas|baudio/nova_hartz_das_rosas.mp3
+Nova Hartz|das Rosas|baudio/nova_hartz_das_rosas_voz2.mp3
+Novo Hamburgo|Alpes do Vale|baudio/novo_hamburgo_alpes_do_vale.mp3
+Novo Hamburgo|Alpes do Vale|baudio/novo_hamburgo_alpes_do_vale_voz2.mp3
+Novo Hamburgo|Boa Saúde|baudio/novo_hamburgo_boa_saude.mp3
+Novo Hamburgo|Boa Saúde|baudio/novo_hamburgo_boa_saude_voz2.mp3
+Novo Hamburgo|Boa Vista|baudio/novo_hamburgo_boa_vista.mp3
+Novo Hamburgo|Boa Vista|baudio/novo_hamburgo_boa_vista_voz2.mp3
+Novo Hamburgo|Canudos|baudio/novo_hamburgo_canudos.mp3
+Novo Hamburgo|Canudos|baudio/novo_hamburgo_canudos_voz2.mp3
+Novo Hamburgo|Centro|baudio/novo_hamburgo_centro.mp3
+Novo Hamburgo|Centro|baudio/novo_hamburgo_centro_voz2.mp3
+Novo Hamburgo|Diehl|baudio/novo_hamburgo_diehl.mp3
+Novo Hamburgo|Diehl|baudio/novo_hamburgo_diehl_voz2.mp3
+Novo Hamburgo|Guarani|baudio/novo_hamburgo_guarani.mp3
+Novo Hamburgo|Guarani|baudio/novo_hamburgo_guarani_voz2.mp3
+Novo Hamburgo|Hamburgo Velho|baudio/novo_hamburgo_hamburgo_velho.mp3
+Novo Hamburgo|Hamburgo Velho|baudio/novo_hamburgo_hamburgo_velho_voz2.mp3
+Novo Hamburgo|Ideal|baudio/novo_hamburgo_ideal.mp3
+Novo Hamburgo|Ideal|baudio/novo_hamburgo_ideal_voz2.mp3
+Novo Hamburgo|Industrial|baudio/novo_hamburgo_industrial.mp3
+Novo Hamburgo|Industrial|baudio/novo_hamburgo_industrial_voz2.mp3
+Novo Hamburgo|Liberdade|baudio/novo_hamburgo_liberdade.mp3
+Novo Hamburgo|Liberdade|baudio/novo_hamburgo_liberdade_voz2.mp3
+Novo Hamburgo|Lomba Grande|baudio/novo_hamburgo_lomba_grande.mp3
+Novo Hamburgo|Lomba Grande|baudio/novo_hamburgo_lomba_grande_voz2.mp3
+Novo Hamburgo|Mauá|baudio/novo_hamburgo_maua.mp3
+Novo Hamburgo|Mauá|baudio/novo_hamburgo_maua_voz2.mp3
+Novo Hamburgo|Operário|baudio/novo_hamburgo_operario.mp3
+Novo Hamburgo|Operário|baudio/novo_hamburgo_operario_voz2.mp3
+Novo Hamburgo|Ouro Branco|baudio/novo_hamburgo_ouro_branco.mp3
+Novo Hamburgo|Ouro Branco|baudio/novo_hamburgo_ouro_branco_voz2.mp3
+Novo Hamburgo|Petrópolis|baudio/novo_hamburgo_petropolis.mp3
+Novo Hamburgo|Petrópolis|baudio/novo_hamburgo_petropolis_voz2.mp3
+Novo Hamburgo|Primavera|baudio/novo_hamburgo_primavera.mp3
+Novo Hamburgo|Primavera|baudio/novo_hamburgo_primavera_voz2.mp3
+Novo Hamburgo|Pátria Nova|baudio/novo_hamburgo_patria_nova.mp3
+Novo Hamburgo|Pátria Nova|baudio/novo_hamburgo_patria_nova_voz2.mp3
+Novo Hamburgo|Rincão|baudio/novo_hamburgo_rincao.mp3
+Novo Hamburgo|Rincão|baudio/novo_hamburgo_rincao_voz2.mp3
+Novo Hamburgo|Rio Branco|baudio/novo_hamburgo_rio_branco.mp3
+Novo Hamburgo|Rio Branco|baudio/novo_hamburgo_rio_branco_voz2.mp3
+Novo Hamburgo|Rondônia|baudio/novo_hamburgo_rondonia.mp3
+Novo Hamburgo|Rondônia|baudio/novo_hamburgo_rondonia_voz2.mp3
+Novo Hamburgo|Roselândia|baudio/novo_hamburgo_roselandia.mp3
+Novo Hamburgo|Roselândia|baudio/novo_hamburgo_roselandia_voz2.mp3
+Novo Hamburgo|Santo Afonso|baudio/novo_hamburgo_santo_afonso.mp3
+Novo Hamburgo|Santo Afonso|baudio/novo_hamburgo_santo_afonso_voz2.mp3
+Novo Hamburgo|São Jorge|baudio/novo_hamburgo_sao_jorge.mp3
+Novo Hamburgo|São Jorge|baudio/novo_hamburgo_sao_jorge_voz2.mp3
+Novo Hamburgo|São José|baudio/novo_hamburgo_sao_jose.mp3
+Novo Hamburgo|São José|baudio/novo_hamburgo_sao_jose_voz2.mp3
+Novo Hamburgo|Vila Nova|baudio/novo_hamburgo_vila_nova.mp3
+Novo Hamburgo|Vila Nova|baudio/novo_hamburgo_vila_nova_voz2.mp3
+Novo Hamburgo|Vila Rosa|baudio/novo_hamburgo_vila_rosa.mp3
+Novo Hamburgo|Vila Rosa|baudio/novo_hamburgo_vila_rosa_voz2.mp3
+Porto Alegre|Aberta dos Morros|baudio/porto_alegre_aberta_dos_morros.mp3
+Porto Alegre|Aberta dos Morros|baudio/porto_alegre_aberta_dos_morros_2.mp3
+Porto Alegre|Aberta dos Morros|baudio/porto_alegre_aberta_dos_morros_voz3.mp3
+Porto Alegre|Agronomia|baudio/porto_alegre_agronomia.mp3
+Porto Alegre|Agronomia|baudio/porto_alegre_agronomia_2.mp3
+Porto Alegre|Agronomia|baudio/porto_alegre_agronomia_voz3.mp3
+Porto Alegre|Anchieta|baudio/porto_alegre_anchieta.mp3
+Porto Alegre|Anchieta|baudio/porto_alegre_anchieta_2.mp3
+Porto Alegre|Anchieta|baudio/porto_alegre_anchieta_voz3.mp3
+Porto Alegre|Arquipélago|baudio/porto_alegre_arquipelago.mp3
+Porto Alegre|Arquipélago|baudio/porto_alegre_arquipelago_2.mp3
+Porto Alegre|Arquipélago|baudio/porto_alegre_arquipelago_voz3.mp3
+Porto Alegre|Auxiliadora|baudio/porto_alegre_auxiliadora.mp3
+Porto Alegre|Auxiliadora|baudio/porto_alegre_auxiliadora_2.mp3
+Porto Alegre|Auxiliadora|baudio/porto_alegre_auxiliadora_voz3.mp3
+Porto Alegre|Azenha|baudio/porto_alegre_azenha.mp3
+Porto Alegre|Azenha|baudio/porto_alegre_azenha_2.mp3
+Porto Alegre|Azenha|baudio/porto_alegre_azenha_voz3.mp3
+Porto Alegre|Bela Vista|baudio/porto_alegre_bela_vista.mp3
+Porto Alegre|Belém Novo|baudio/porto_alegre_belem_novo.mp3
+Porto Alegre|Belém Velho|baudio/porto_alegre_belem_velho.mp3
+Porto Alegre|Boa Vista|baudio/porto_alegre_boa_vista.mp3
+Porto Alegre|Boa Vista do Sul|baudio/porto_alegre_boa_vista_do_sul.mp3
+Porto Alegre|Bom Fim|baudio/porto_alegre_bom_fim.mp3
+Porto Alegre|Bom Jesus|baudio/porto_alegre_bom_jesus.mp3
+Porto Alegre|Camaquã|baudio/porto_alegre_camaqua.mp3
+Porto Alegre|Campo Novo|baudio/porto_alegre_campo_novo.mp3
+Porto Alegre|Cascata|baudio/porto_alegre_cascata.mp3
+Porto Alegre|Cavalhada|baudio/porto_alegre_cavalhada.mp3
+Porto Alegre|Centro Histórico|baudio/porto_alegre_centro_historico.mp3
+Porto Alegre|Chapéu do Sol|baudio/porto_alegre_chapeu_do_sol.mp3
+Porto Alegre|Chácara das Pedras|baudio/porto_alegre_chacara_das_pedras.mp3
+Porto Alegre|Cidade Baixa|baudio/porto_alegre_cidade_baixa.mp3
+Porto Alegre|Coronel Aparício Borges|baudio/porto_alegre_coronel_aparicio_borges.mp3
+Porto Alegre|Costa e Silva|baudio/porto_alegre_costa_e_silva.mp3
+Porto Alegre|Cristal|baudio/porto_alegre_cristal.mp3
+Porto Alegre|Cristo Redentor|baudio/porto_alegre_cristo_redentor.mp3
+Porto Alegre|Espírito Santo|baudio/porto_alegre_espirito_santo.mp3
+Porto Alegre|Extrema|baudio/porto_alegre_extrema.mp3
+Porto Alegre|Farrapos|baudio/porto_alegre_farrapos.mp3
+Porto Alegre|Farroupilha|baudio/porto_alegre_farroupilha.mp3
+Porto Alegre|Floresta|baudio/porto_alegre_floresta.mp3
+Porto Alegre|Glória|baudio/porto_alegre_gloria.mp3
+Porto Alegre|Guarujá|baudio/porto_alegre_guaruja.mp3
+Porto Alegre|Higienópolis|baudio/porto_alegre_higienopolis.mp3
+Porto Alegre|Humaitá|baudio/porto_alegre_humaita.mp3
+Porto Alegre|Hípica|baudio/porto_alegre_hipica.mp3
+Porto Alegre|Independência|baudio/porto_alegre_independencia.mp3
+Porto Alegre|Ipanema|baudio/porto_alegre_ipanema.mp3
+Porto Alegre|Jardim Botânico|baudio/porto_alegre_jardim_botanico.mp3
+Porto Alegre|Jardim Carvalho|baudio/porto_alegre_jardim_carvalho.mp3
+Porto Alegre|Jardim Europa|baudio/porto_alegre_jardim_europa.mp3
+Porto Alegre|Jardim Floresta|baudio/porto_alegre_jardim_floresta.mp3
+Porto Alegre|Jardim Isabel|baudio/porto_alegre_jardim_isabel.mp3
+Porto Alegre|Jardim Itu|baudio/porto_alegre_jardim_itu.mp3
+Porto Alegre|Jardim Leopoldina|baudio/porto_alegre_jardim_leopoldina.mp3
+Porto Alegre|Jardim Lindóia|baudio/porto_alegre_jardim_lindoia.mp3
+Porto Alegre|Jardim Sabará|baudio/porto_alegre_jardim_sabara.mp3
+Porto Alegre|Jardim São Pedro|baudio/porto_alegre_jardim_sao_pedro.mp3
+Porto Alegre|Jardim do Salso|baudio/porto_alegre_jardim_do_salso.mp3
+Porto Alegre|Lageado|baudio/porto_alegre_lageado.mp3
+Porto Alegre|Lami|baudio/porto_alegre_lami.mp3
+Porto Alegre|Lomba do Pinheiro|baudio/porto_alegre_lomba_do_pinheiro.mp3
+Porto Alegre|Medianeira|baudio/porto_alegre_medianeira.mp3
+Porto Alegre|Menino-Deus|baudio/porto_alegre_menino_deus.mp3
+Porto Alegre|Moinhos de Vento|baudio/porto_alegre_moinhos_de_vento.mp3
+Porto Alegre|Mont’Serrat|baudio/porto_alegre_mont_serrat.mp3
+Porto Alegre|Morro Santana|baudio/porto_alegre_morro_santana.mp3
+Porto Alegre|Mário Quintana|baudio/porto_alegre_mario_quintana.mp3
+Porto Alegre|Navegantes|baudio/porto_alegre_navegantes.mp3
+Porto Alegre|Nonoai|baudio/porto_alegre_nonoai.mp3
+Porto Alegre|Parque Santa Fé|baudio/porto_alegre_parque_santa_fe.mp3
+Porto Alegre|Partenon|baudio/porto_alegre_partenon.mp3
+Porto Alegre|Passo da Areia|baudio/porto_alegre_passo_da_areia.mp3
+Porto Alegre|Passo das Pedras|baudio/porto_alegre_passo_das_pedras.mp3
+Porto Alegre|Pedra Redonda|baudio/porto_alegre_pedra_redonda.mp3
+Porto Alegre|Petrópolis|baudio/porto_alegre_petropolis.mp3
+Porto Alegre|Pitinga|baudio/porto_alegre_pitinga.mp3
+Porto Alegre|Ponta Grossa|baudio/porto_alegre_ponta_grossa.mp3
+Porto Alegre|Praia de Belas|baudio/porto_alegre_praia_de_belas.mp3
+Porto Alegre|Restinga|baudio/porto_alegre_restinga.mp3
+Porto Alegre|Rio Branco|baudio/porto_alegre_rio_branco.mp3
+Porto Alegre|Rubem Berta|baudio/porto_alegre_rubem_berta.mp3
+Porto Alegre|Santa Cecília|baudio/porto_alegre_santa_cecilia.mp3
+Porto Alegre|Santa Maria Goretti|baudio/porto_alegre_santa_maria_goretti.mp3
+Porto Alegre|Santa Rosa de Lima|baudio/porto_alegre_santa_rosa_de_lima.mp3
+Porto Alegre|Santa Tereza|baudio/porto_alegre_santa_tereza.mp3
+Porto Alegre|Santana|baudio/porto_alegre_santana.mp3
+Porto Alegre|Santo Antônio|baudio/porto_alegre_santo_antonio.mp3
+Porto Alegre|Sarandi|baudio/porto_alegre_sarandi.mp3
+Porto Alegre|Serraria|baudio/porto_alegre_serraria.mp3
+Porto Alegre|São Caetano|baudio/porto_alegre_sao_caetano.mp3
+Porto Alegre|São Geraldo|baudio/porto_alegre_sao_geraldo.mp3
+Porto Alegre|São João|baudio/porto_alegre_sao_joao.mp3
+Porto Alegre|São Sebastião|baudio/porto_alegre_sao_sebastiao.mp3
+Porto Alegre|Sétimo Céu|baudio/porto_alegre_setimo_ceu.mp3
+Porto Alegre|Teresópolis|baudio/porto_alegre_teresopolis.mp3
+Porto Alegre|Tristeza|baudio/porto_alegre_tristeza.mp3
+Porto Alegre|Três Figueiras|baudio/porto_alegre_tres_figueiras.mp3
+Porto Alegre|Vila Assunção|baudio/porto_alegre_vila_assuncao.mp3
+Porto Alegre|Vila Conceição|baudio/porto_alegre_vila_conceicao.mp3
+Porto Alegre|Vila Ipiranga|baudio/porto_alegre_vila_ipiranga.mp3
+Porto Alegre|Vila Jardim|baudio/porto_alegre_vila_jardim.mp3
+Porto Alegre|Vila João Pessoa|baudio/porto_alegre_vila_joao_pessoa.mp3
+Porto Alegre|Vila Nova|baudio/porto_alegre_vila_nova.mp3
+Porto Alegre|Vila São José|baudio/porto_alegre_vila_sao_jose.mp3
+São Leopoldo|Arroio da Manteiga|baudio/sao_leopoldo_arroio_da_manteiga_voz1.mp3
+São Leopoldo|Arroio da Manteiga|baudio/sao_leopoldo_arroio_da_manteiga_voz2.mp3
+São Leopoldo|Boa Vista|baudio/sao_leopoldo_boa_vista_voz1.mp3
+São Leopoldo|Boa Vista|baudio/sao_leopoldo_boa_vista_voz2.mp3
+São Leopoldo|Campestre|baudio/sao_leopoldo_campestre_voz1.mp3
+São Leopoldo|Campestre|baudio/sao_leopoldo_campestre_voz2.mp3
+São Leopoldo|Campina|baudio/sao_leopoldo_campina_voz1.mp3
+São Leopoldo|Campina|baudio/sao_leopoldo_campina_voz2.mp3
+São Leopoldo|Centro|baudio/sao_leopoldo_centro_voz1.mp3
+São Leopoldo|Centro|baudio/sao_leopoldo_centro_voz2.mp3
+São Leopoldo|Cristo Rei|baudio/sao_leopoldo_cristo_rei_voz1.mp3
+São Leopoldo|Cristo Rei|baudio/sao_leopoldo_cristo_rei_voz2.mp3
+São Leopoldo|Duque de Caxias|baudio/sao_leopoldo_duque_de_caxias_voz1.mp3
+São Leopoldo|Duque de Caxias|baudio/sao_leopoldo_duque_de_caxias_voz2.mp3
+São Leopoldo|Fazenda São Borja|baudio/sao_leopoldo_fazenda_sao_borja_voz1.mp3
+São Leopoldo|Fazenda São Borja|baudio/sao_leopoldo_fazenda_sao_borja_voz2.mp3
+São Leopoldo|Feitoria|baudio/sao_leopoldo_feitoria_voz1.mp3
+São Leopoldo|Feitoria|baudio/sao_leopoldo_feitoria_voz2.mp3
+São Leopoldo|Fião|baudio/sao_leopoldo_fiao_voz1.mp3
+São Leopoldo|Fião|baudio/sao_leopoldo_fiao_voz2.mp3
+São Leopoldo|Jardim América|baudio/sao_leopoldo_jardim_america_voz1.mp3
+São Leopoldo|Jardim América|baudio/sao_leopoldo_jardim_america_voz2.mp3
+São Leopoldo|Morro do Espelho|baudio/sao_leopoldo_morro_do_espelho_voz1.mp3
+São Leopoldo|Morro do Espelho|baudio/sao_leopoldo_morro_do_espelho_voz2.mp3
+São Leopoldo|Padre Reus|baudio/sao_leopoldo_padre_reus_voz1.mp3
+São Leopoldo|Padre Reus|baudio/sao_leopoldo_padre_reus_voz2.mp3
+São Leopoldo|Pinheiro|baudio/sao_leopoldo_pinheiro_voz1.mp3
+São Leopoldo|Pinheiro|baudio/sao_leopoldo_pinheiro_voz2.mp3
+São Leopoldo|Rio Branco|baudio/sao_leopoldo_rio_branco_voz1.mp3
+São Leopoldo|Rio Branco|baudio/sao_leopoldo_rio_branco_voz2.mp3
+São Leopoldo|Rio dos Sinos|baudio/sao_leopoldo_rio_dos_sinos_voz1.mp3
+São Leopoldo|Rio dos Sinos|baudio/sao_leopoldo_rio_dos_sinos_voz2.mp3
+São Leopoldo|Santa Teresa|baudio/sao_leopoldo_santa_teresa_voz1.mp3
+São Leopoldo|Santa Teresa|baudio/sao_leopoldo_santa_teresa_voz2.mp3
+São Leopoldo|Santo André|baudio/sao_leopoldo_santo_andre_voz1.mp3
+São Leopoldo|Santo André|baudio/sao_leopoldo_santo_andre_voz2.mp3
+São Leopoldo|Santos Dumont|baudio/sao_leopoldo_santos_dumont_voz1.mp3
+São Leopoldo|Santos Dumont|baudio/sao_leopoldo_santos_dumont_voz2.mp3
+São Leopoldo|Scharlau|baudio/sao_leopoldo_scharlau_voz1.mp3
+São Leopoldo|Scharlau|baudio/sao_leopoldo_scharlau_voz2.mp3
+São Leopoldo|São José|baudio/sao_leopoldo_sao_jose_voz1.mp3
+São Leopoldo|São José|baudio/sao_leopoldo_sao_jose_voz2.mp3
+São Leopoldo|São João Batista|baudio/sao_leopoldo_sao_joao_batista_voz1.mp3
+São Leopoldo|São João Batista|baudio/sao_leopoldo_sao_joao_batista_voz2.mp3
+São Leopoldo|São Miguel|baudio/sao_leopoldo_sao_miguel_voz1.mp3
+São Leopoldo|São Miguel|baudio/sao_leopoldo_sao_miguel_voz2.mp3
+São Leopoldo|Vicentina|baudio/sao_leopoldo_vicentina_voz1.mp3
+São Leopoldo|Vicentina|baudio/sao_leopoldo_vicentina_voz2.mp3
+Viamão|Augusta|baudio/viamao_augusta_voz1.mp3
+Viamão|Augusta|baudio/viamao_augusta_voz2.mp3
+Viamão|Branquinha|baudio/viamao_branquinha_voz1.mp3
+Viamão|Branquinha|baudio/viamao_branquinha_voz2.mp3
+Viamão|Cecília|baudio/viamao_cecilia_voz1.mp3
+Viamão|Cecília|baudio/viamao_cecilia_voz2.mp3
+Viamão|Centro|baudio/viamao_centro_voz1.mp3
+Viamão|Centro|baudio/viamao_centro_voz2.mp3
+Viamão|Cocão|baudio/viamao_cocao_voz1.mp3
+Viamão|Cocão|baudio/viamao_cocao_voz2.mp3
+Viamão|Cocão|baudio/viamao_cocao_voz3.mp3
+Viamão|Elsa|baudio/viamao_elsa_voz1.mp3
+Viamão|Elsa|baudio/viamao_elsa_voz2.mp3
+Viamão|Estância Grande|baudio/viamao_estancia_grande_voz1.mp3
+Viamão|Estância Grande|baudio/viamao_estancia_grande_voz2.mp3
+Viamão|Fiuza|baudio/viamao_fiuza_voz1.mp3
+Viamão|Fiuza|baudio/viamao_fiuza_voz2.mp3
+Viamão|Krahe|baudio/viamao_krahe_voz1.mp3
+Viamão|Krahe|baudio/viamao_krahe_voz2.mp3
+Viamão|Martinica|baudio/viamao_martinica_voz1.mp3
+Viamão|Martinica|baudio/viamao_martinica_voz2.mp3
+Viamão|Parque Saint’Hilaire|baudio/viamao_parque_saint_hilaire_voz1.mp3
+Viamão|Parque Saint’Hilaire|baudio/viamao_parque_saint_hilaire_voz2.mp3
+Viamão|Passo do Vigário|baudio/viamao_passo_do_vigario_voz1.mp3
+Viamão|Passo do Vigário|baudio/viamao_passo_do_vigario_voz2.mp3
+Viamão|Querência|baudio/viamao_querencia_voz1.mp3
+Viamão|Querência|baudio/viamao_querencia_voz2.mp3
+Viamão|Santa Isabel|baudio/viamao_santa_isabel_voz1.mp3
+Viamão|Santa Isabel|baudio/viamao_santa_isabel_voz2.mp3
+Viamão|Santo Onofre|baudio/viamao_santo_onofre_voz1.mp3
+Viamão|Santo Onofre|baudio/viamao_santo_onofre_voz2.mp3
+Viamão|Santo Onofre|baudio/viamao_santo_onofre_voz3.mp3
+Viamão|São Lucas|baudio/viamao_sao_lucas_voz1.mp3
+Viamão|São Lucas|baudio/viamao_sao_lucas_voz2.mp3
+Viamão|São Tomé|baudio/viamao_sao_tome_voz1.mp3
+Viamão|São Tomé|baudio/viamao_sao_tome_voz2.mp3
+Viamão|Tarumã|baudio/viamao_taruma_voz1.mp3
+Viamão|Tarumã|baudio/viamao_taruma_voz2.mp3
+Viamão|Viamópolis|baudio/viamao_viamopolis_voz1.mp3
+Viamão|Viamópolis|baudio/viamao_viamopolis_voz2.mp3
