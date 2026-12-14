@@ -1,0 +1,152 @@
+pardal|Porto Alegre - Av. Assis Brasil 4908 (B/C)|-30.00546|-51.13886|60|poa-assis-brasil-4908-bc.mp3
+pardal|Porto Alegre - Av. Assis Brasil 4935 (C/B)|-30.00589|-51.13861|60|poa-assis-brasil-4935-cb.mp3
+pardal|Porto Alegre - Av. Assis Brasil 8207 (C/B)|-29.98327|-51.11652|60|poa-assis-brasil-8207-cb.mp3
+pardal|Porto Alegre - Av. Assis Brasil 8292 (B/C)|-29.98237|-51.11635|60|poa-assis-brasil-8292-bc.mp3
+pardal|Porto Alegre - Av. Bento Gonçalves 4021 (C/B)|-30.06243|-51.1759|60|poa-bento-goncalves-4021-cb.mp3
+pardal|Porto Alegre - Av. Bento Gonçalves 6987 (C/B)|-30.06847|-51.14639|60|poa-bento-goncalves-6987-cb.mp3
+pardal|Porto Alegre - Av. Bento Gonçalves 6992 (B/C)|-30.06808|-51.14585|60|poa-bento-goncalves-6992-bc.mp3
+pardal|Porto Alegre - Av. Bento Gonçalves 8083 (C/B)|-30.0743|-51.13679|60|poa-bento-goncalves-8083-cb.mp3
+pardal|Porto Alegre - Av. Bento Gonçalves defronte 8083 (B/C)|-30.0743|-51.13679|60|poa-bento-goncalves-8083-bc.mp3
+pardal|Porto Alegre - Av. Bento Gonçalves 9515 (C/B)|-30.0772|-51.12288|60|poa-bento-goncalves-9515-cb.mp3
+pardal|Porto Alegre - Av. Bento Gonçalves 9515 (B/C)|-30.0772|-51.12288|60|poa-bento-goncalves-9515-bc.mp3
+pardal|Porto Alegre - Av. da Cavalhada 3696 (B/C)|-30.10811|-51.22704|60|poa-cavalhada-3696-bc.mp3
+pardal|Porto Alegre - Av. da Cavalhada defronte 4530 (C/B)|-30.11542|-51.22535|60|poa-cavalhada-4530-cb.mp3
+pardal|Porto Alegre - Av. da Cavalhada 4530 (B/C)|-30.11542|-51.22535|60|poa-cavalhada-4530-bc.mp3
+pardal|Porto Alegre - Av. Diário de Notícias 400 (B/C)|-30.08553|-51.24742|60|poa-diario-de-noticias-400-bc.mp3
+pardal|Porto Alegre - Av. Diário de Notícias 915 (C/B)|-30.08548|-51.24768|60|poa-diario-de-noticias-915-cb.mp3
+pardal|Porto Alegre - Av. Edvaldo Pereira Paiva km 3,5 (C/B)|-30.03678|-51.24066|60|poa-edvaldo-pereira-paiva-km35-cb.mp3
+pardal|Porto Alegre - Av. Edvaldo Pereira Paiva km 3,5 (B/C)|-30.03678|-51.24066|60|poa-edvaldo-pereira-paiva-km35-bc.mp3
+pardal|Porto Alegre - Av. Eduardo Prado defronte 1270 (C/B)|-30.12971|-51.21828|60|poa-eduardo-prado-1270-cb.mp3
+pardal|Porto Alegre - Av. Eduardo Prado 1370 (B/C)|-30.13072|-51.21791|60|poa-eduardo-prado-1370-bc.mp3
+pardal|Porto Alegre - Av. Ipiranga 2860 (B/C)|-30.04501|-51.19941|60|poa-ipiranga-2860-bc.mp3
+pardal|Porto Alegre - Av. Ipiranga 8185 (C/B)|-30.05785|-51.15523|60|poa-ipiranga-8185-cb.mp3
+pardal|Porto Alegre - Av. Ipiranga defronte 8185 (B/C)|-30.05785|-51.15523|60|poa-ipiranga-8185-bc.mp3
+pardal|Porto Alegre - Av. João de Oliveira Remião 702 (C/B)|-30.08255|-51.13164|60|poa-joao-de-oliveira-remiao-702-cb.mp3
+pardal|Porto Alegre - Av. João de Oliveira Remião 702 (B/C)|-30.08255|-51.13164|60|poa-joao-de-oliveira-remiao-702-bc.mp3
+pardal|Porto Alegre - Av. João de Oliveira Remião 5989 (C/B)|-30.11702|-51.10895|60|poa-joao-de-oliveira-remiao-5989-cb.mp3
+pardal|Porto Alegre - Av. João de Oliveira Remião 5989 (B/C)|-30.11702|-51.10895|60|poa-joao-de-oliveira-remiao-5989-bc.mp3
+pardal|Porto Alegre - Av. João de Oliveira Remião 8165 (C/B)|-30.13182|-51.09775|60|poa-joao-de-oliveira-remiao-8165-cb.mp3
+pardal|Porto Alegre - Av. João de Oliveira Remião defronte 8241 (B/C)|-30.13217|-51.09759|60|poa-joao-de-oliveira-remiao-8241-bc.mp3
+pardal|Porto Alegre - Av. Manoel Elias 768 (S/N)|-30.02207|-51.11965|60|poa-manoel-elias-768-sn.mp3
+pardal|Porto Alegre - Av. Manoel Elias 1822 (N/S)|-30.03186|-51.12086|60|poa-manoel-elias-1822-ns.mp3
+pardal|Porto Alegre - Av. Manoel Elias 1822 (S/N)|-30.03186|-51.12086|60|poa-manoel-elias-1822-sn.mp3
+pardal|Porto Alegre - Av. Dr. Nilo Peçanha defronte 350 (C/B)|-30.03264|-51.18447|60|poa-nilo-pecanha-350-cb.mp3
+pardal|Porto Alegre - Av. Dr. Nilo Peçanha 350 (B/C)|-30.03264|-51.18447|60|poa-nilo-pecanha-350-bc.mp3
+pardal|Porto Alegre - Av. Dr. Nilo Peçanha 2685 (C/B)|-30.02832|-51.16518|60|poa-nilo-pecanha-2685-cb.mp3
+pardal|Porto Alegre - Av. Nonoai 849 (N/S)|-30.0908|-51.21998|60|poa-nonoai-849-ns.mp3
+pardal|Porto Alegre - Av. Padre Cacique 1800 (C/B)|-30.07648|-51.24372|60|poa-padre-cacique-1800-cb.mp3
+pardal|Porto Alegre - Av. Pres. Castello Branco I/C a 40m da Av. São Pedro (I/C)|-30.00653|-51.20962|80|poa-castello-branco-saopedro-ic.mp3
+pardal|Porto Alegre - Av. Pres. Castello Branco km 1 (C/I)|-30.00653|-51.20962|80|poa-castello-branco-km1-ci.mp3
+pardal|Porto Alegre - Av. Protásio Alves 7777 (C/B)|-30.04197|-51.13314|60|poa-protasio-alves-7777-cb.mp3
+pardal|Porto Alegre - Av. Protásio Alves 7777 (B/C)|-30.04197|-51.13314|60|poa-protasio-alves-7777-bc.mp3
+pardal|Porto Alegre - Av. Protásio Alves defronte 10564 (C/B)|-30.04091|-51.1072|60|poa-protasio-alves-10564-cb.mp3
+pardal|Porto Alegre - Av. Protásio Alves defronte 10835 (B/C)|-30.04156|-51.10483|60|poa-protasio-alves-10835-bc.mp3
+pardal|Porto Alegre - Av. Sertório 1943 (C/B)|-30.00329|-51.18587|60|poa-sertorio-1943-cb.mp3
+pardal|Porto Alegre - Av. Sen. Tarso Dutra a 32m da Rua Rubens Hofmeister (N/S)|-30.04475|-51.17702|60|poa-tarso-dutra-rubens-hofmeister-ns.mp3
+pardal|Porto Alegre - Av. Wenceslau Escobar defronte 1657 (B/C)|-30.10329|-51.25191|60|poa-wenceslau-escobar-1657-bc.mp3
+pardal|Viamão - Av. João Carlos Vialle Dias, nº 1524, Tarumã (ERS-118/Centro)|-30.06683|-51.0202|40|viamao-joao-carlos-vialle-dias-1524-ers118-centro.mp3
+pardal|Viamão - Av. João Carlos Vialle Dias, nº 1470, Tarumã (Centro/ERS-118)|-30.06772|-51.02682|40|viamao-joao-carlos-vialle-dias-1470-centro-ers118.mp3
+pardal|Viamão - Av. Mendanha, próximo ao nº 140, Centro (Bairro/ERS-040)|-30.07784|-51.03761|40|viamao-mendanha-140-bairro-ers040.mp3
+pardal|Viamão - Av. Mendanha, próximo ao nº 105, Centro (ERS-040/Bairro)|-30.07805|-51.03755|40|viamao-mendanha-105-ers040-bairro.mp3
+pardal|Viamão - Rua José Garibaldi, próximo ao nº 1970, Passo do Vigário (ERS-118/Bairro)|-30.08462|-51.00665|40|viamao-jose-garibaldi-1970-ers118-bairro.mp3
+pardal|Viamão - Rua José Garibaldi, próximo ao nº 1970, Passo do Vigário (Bairro/ERS-118)|-30.08462|-51.00665|40|viamao-jose-garibaldi-1970-bairro-ers118.mp3
+pardal|Viamão - Av. Plácido Mottin, oposto nº 2461, Cecília (Bairro/Centro)|-30.0607|-51.09387|40|viamao-placido-mottin-2461-bairro-centro.mp3
+pardal|Viamão - Av. Plácido Mottin, oposto nº 2425, Cecília (Centro/Bairro)|-30.06096|-51.09405|40|viamao-placido-mottin-2425-centro-bairro.mp3
+pardal|Viamão - ERS-118, entre as paradas 74 e 75 (altura do Mercado Autódromo)|-30.07364|-51.01598||viamao-ers-118-paradas-74-75-sentido-nao-informado.mp3
+pardal|Gravataí - Avenida Ely Corrêa, parada 97 (ambos os sentidos)|-29.93281|-50.93766|60|gravatai-avenida-ely-correa-parada97-ambos-sentidos.mp3
+pardal|Gravataí - Avenida Dorival Cândido Luz de Oliveira, parada 74 (Curva do Bigode, em frente ao quartel do Corpo de Bombeiros)|-29.93654|-51.01776||gravatai-avenida-dorival-candido-luz-de-oliveira-parada74-nao-informado.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 185 (POA/Gravataí)|-29.95788|-51.10932|60|cachoeirinha-flores-da-cunha-185-poa-gravatai.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 288 (Gravataí/POA)|-29.95714|-51.10926|60|cachoeirinha-flores-da-cunha-288-gravatai-poa.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 1113 (POA/Gravataí)|-29.95263|-51.10212|60|cachoeirinha-flores-da-cunha-1113-poa-gravatai.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 1122 (Gravataí/POA)|-29.95193|-51.102|60|cachoeirinha-flores-da-cunha-1122-gravatai-poa.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 2700 (POA/Gravataí)|-29.94389|-51.08934|60|cachoeirinha-flores-da-cunha-2700-poa-gravatai.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 2830|-29.94369|-51.08923|60|cachoeirinha-flores-da-cunha-2830-nao-informado.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha / Rua Monte Carlo (Gravataí/POA)|-29.93981|-51.08653|60|cachoeirinha-flores-da-cunha-monte-carlo-gravatai-poa.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha / Rua Monte Carlo (lado oposto) (POA/Gravataí)|-29.93981|-51.08653|60|cachoeirinha-flores-da-cunha-monte-carlo-poa-gravatai.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 3999 (POA/Gravataí)|-29.93614|-51.08006|60|cachoeirinha-flores-da-cunha-3999-poa-gravatai.mp3
+pardal|Cachoeirinha - Av. Flores da Cunha, 4002 (Gravataí/POA)|-29.93437|-51.07934|60|cachoeirinha-flores-da-cunha-4002-gravatai-poa.mp3
+pardal|Cachoeirinha - Av. Fernando Ferrari, 655|-29.94499|-51.10211|60|cachoeirinha-fernando-ferrari-655-nao-informado.mp3
+pardal|Cachoeirinha - Av. Fernando Ferrari, 830|-29.94694|-51.1027|60|cachoeirinha-fernando-ferrari-830-nao-informado.mp3
+pardal|Cachoeirinha - Av. Fernando Ferrari, 1535|-29.93718|-51.09964|60|cachoeirinha-fernando-ferrari-1535-nao-informado.mp3
+pardal|Cachoeirinha - Av. Fernando Ferrari, 1563|-29.94055|-51.10116|60|cachoeirinha-fernando-ferrari-1563-nao-informado.mp3
+pardal|Cachoeirinha - Rua Papa João XXIII, 533|-29.95359|-51.09448|40|cachoeirinha-papa-joao-xxiii-533-nao-informado.mp3
+pardal|Cachoeirinha - Rua Papa João XXIII, 558|-29.95396|-51.09412|40|cachoeirinha-papa-joao-xxiii-558-nao-informado.mp3
+semaforo|Porto Alegre - Av. Protásio Alves x Rua Vicente da Fontoura|-30.04021|-51.19593||poa-das-protasio-alves-vicente-da-fontoura.mp3
+semaforo|Porto Alegre - Av. Bento Gonçalves x Av. Princesa Isabel|-30.05065|-51.21216||poa-das-bento-goncalves-princesa-isabel.mp3
+semaforo|Porto Alegre - Av. Baltazar de Oliveira Garcia x Av. Dante Ângelo Pilla/Av. Manoel Elias|-30.0151|-51.11915||poa-das-baltazar-oliveira-garcia-manoel-elias.mp3
+semaforo|Porto Alegre - Av. Ipiranga x Rua Silva Só x Rua São Manoel|-30.04307|-51.20462||poa-das-ipiranga-silva-so.mp3
+semaforo|Porto Alegre - Av. Aparício Borges x Av. Oscar Pereira|-30.07402|-51.20262||poa-das-aparicio-borges-oscar-pereira.mp3
+semaforo|Porto Alegre - Av. Sertório x Rua Souza Reis/Rua Edu Chaves|-30.00195|-51.19019||poa-das-sertorio-souza-reis.mp3
+semaforo|Porto Alegre - Av. Bento Gonçalves x Av. Antônio de Carvalho|-30.06541|-51.15141||poa-das-bento-goncalves-antonio-de-carvalho.mp3
+semaforo|Porto Alegre - Av. Cavalhada/Av. Nonoai x Av. Campos Velho/Av. Vicente Monteggia|-30.09514|-51.22558||poa-das-cavalhada-nonoai-campos-velho.mp3
+semaforo|Porto Alegre - Av. Bento Gonçalves x Est. João de Oliveira Remião|-30.07685|-51.1294||poa-das-bento-goncalves-joao-de-oliveira-remiao.mp3
+semaforo|Porto Alegre - Av. Protásio Alves x Rua Ramiro Barcelos x Av. Venâncio Aires x Osvaldo Aranha|-30.0369|-51.2083||poa-das-protasio-alves-ramiro-barcelos.mp3
+semaforo|Porto Alegre - Av. Sertório x Av. Ceará|-30.00164|-51.19168||poa-das-sertorio-ceara.mp3
+semaforo|Porto Alegre - Av. Ipiranga x Av. Salvador França|-30.05781|-51.18374||poa-das-ipiranga-salvador-franca.mp3
+semaforo|Porto Alegre - Av. Farrapos x Rua Walmor Paulo Sauter/Rua Santo Antônio|-30.02533|-51.21538||poa-das-farrapos-santo-antonio.mp3
+semaforo|Porto Alegre - Av. Plínio Brasil Milano x Av. Augusto Meyer x Av. Carlos Gomes|-30.022|-51.18438||poa-das-plinio-brasil-milano-carlos-gomes.mp3
+semaforo|Porto Alegre - Av. Ipiranga x Av. Azenha|-30.04779|-51.21351||poa-das-ipiranga-azenha.mp3
+lombada|Porto Alegre - Av. Antônio de Carvalho, 2320 (N/S)|-30.04853|-51.14427||poa-lombada-antonio-de-carvalho-2320-ns.mp3
+lombada|Porto Alegre - Av. Antônio de Carvalho a 10m do nro 2079 (S/N)|-30.05088|-51.14488||poa-lombada-antonio-de-carvalho-2079-sn.mp3
+lombada|Porto Alegre - Av. Baltazar de Oliveira Garcia, 1981 (C/B)|-30.01259|-51.12494||poa-lombada-baltazar-oliveira-garcia-1981-cb.mp3
+lombada|Porto Alegre - Av. Baltazar de Oliveira Garcia, 1956 (B/C)|-30.01229|-51.12462||poa-lombada-baltazar-oliveira-garcia-1956-bc.mp3
+lombada|Porto Alegre - Av. Benjamin Constant, 415 (corredor de ônibus) (B/C)|-30.00701|-51.18962||poa-lombada-benjamin-constant-415-bc.mp3
+lombada|Porto Alegre - Av. Icaraí, 1719 (C/B)|-30.09481|-51.24498||poa-lombada-icarai-1719-cb.mp3
+lombada|Porto Alegre - Av. Icaraí defronte a 38 metros do n.° 1949 (B/C)|-30.096|-51.24667||poa-lombada-icarai-1949-bc.mp3
+lombada|Porto Alegre - Av. Juca Batista, 3151 (C/B)|-30.15233|-51.20129||poa-lombada-juca-batista-3151-cb.mp3
+lombada|Porto Alegre - Av. Juca Batista, 3156 (B/C)|-30.15268|-51.20091||poa-lombada-juca-batista-3156-bc.mp3
+lombada|Porto Alegre - Estrada João de Oliveira Remião defronte nro. 6609 (C/B)|-30.12492|-51.10575||poa-lombada-joao-de-oliveira-remiao-6609-cb.mp3
+lombada|Porto Alegre - Estrada João de Oliveira Remião defronte nro. 6609 (B/C)|-30.12492|-51.10575||poa-lombada-joao-de-oliveira-remiao-6609-bc.mp3
+lombada|Porto Alegre - Rua Otávio Santos, 330 (N/S)|-30.04015|-51.14534||poa-lombada-otavio-santos-330-ns.mp3
+lombada|Porto Alegre - Rua Otávio Santos, 257 (S/N)|-30.03964|-51.14485||poa-lombada-otavio-santos-257-sn.mp3
+lombada|Porto Alegre - Av. Prof. Oscar Pereira, 4464 (C/B)|-30.0852|-51.19038||poa-lombada-oscar-pereira-4464-cb.mp3
+lombada|Porto Alegre - Av. Prof. Oscar Pereira, 4464 (B/C)|-30.0852|-51.19038||poa-lombada-oscar-pereira-4464-bc.mp3
+lombada|Porto Alegre - Av. Prof. Oscar Pereira, 4821 (C/B)|-30.08755|-51.18754||poa-lombada-oscar-pereira-4821-cb.mp3
+lombada|Porto Alegre - Av. Prof. Oscar Pereira, 4836 (B/C)|-30.08705|-51.18764||poa-lombada-oscar-pereira-4836-bc.mp3
+lombada|Porto Alegre - Av. Osvaldo Aranha defronte 1208 (corredor de ônibus) (C/B)|-30.03567|-51.2105||poa-lombada-osvaldo-aranha-1208-cb.mp3
+lombada|Porto Alegre - Av. Osvaldo Aranha, 1328 (corredor de ônibus) (B/C)|-30.03629|-51.20937||poa-lombada-osvaldo-aranha-1328-bc.mp3
+lombada|Porto Alegre - Av. Osvaldo Aranha defronte 734 (corredor de ônibus) (B/C)|-30.03343|-51.21477||poa-lombada-osvaldo-aranha-734-bc.mp3
+lombada|Porto Alegre - Av. Osvaldo Aranha defronte 1000 (corredor de ônibus) (B/C)|-30.03469|-51.21242||poa-lombada-osvaldo-aranha-1000-bc.mp3
+lombada|Porto Alegre - Rua Paul Harris, 415 (N/S)|-30.01995|-51.14292||poa-lombada-paul-harris-415-ns.mp3
+lombada|Porto Alegre - Rua Paul Harris defronte ao nro 467 (S/N)|-30.02054|-51.14294||poa-lombada-paul-harris-467-sn.mp3
+lombada|Porto Alegre - Av. Plínio Brasil Milano, 365 (B/C)|-30.02218|-51.18766||poa-lombada-plinio-brasil-milano-365-bc.mp3
+lombada|Porto Alegre - Av. Saturnino de Brito, 1400 (N/S)|-30.02975|-51.15107||poa-lombada-saturnino-de-brito-1400-ns.mp3
+lombada|Porto Alegre - Av. Saturnino de Brito defronte 1400 (S/N)|-30.02975|-51.15107||poa-lombada-saturnino-de-brito-1400-sn.mp3
+lombada|Porto Alegre - Av. Padre Cacique defronte 1028 (corredor de ônibus) (C/B)|-30.06738|-51.23579||poa-lombada-padre-cacique-1028-cb.mp3
+lombada|Porto Alegre - Av. Padre Cacique, 1178 (corredor de ônibus) (B/C)|-30.06859|-51.23653||poa-lombada-padre-cacique-1178-bc.mp3
+lombada|Porto Alegre - Trincheira de acesso a Av. Ceará (I/C)|-29.99535|-51.18888||poa-lombada-trincheira-avenida-ceara-ic.mp3
+lombada|Porto Alegre - Av. João Pessoa, 567 (corredor de ônibus) (C/B)|-30.03703|-51.21989||poa-lombada-joao-pessoa-567-cb-a.mp3
+lombada|Porto Alegre - Av. João Pessoa, 567 (corredor de ônibus) (C/B)|-30.03703|-51.21989||poa-lombada-joao-pessoa-567-cb-b.mp3
+lombada|Porto Alegre - Av. Bento Gonçalves, 2873 (corredor de ônibus) (C/B)|-30.06312|-51.18665||poa-lombada-bento-goncalves-2873-cb.mp3
+lombada|Porto Alegre - Av. Bento Gonçalves defronte 3065 (corredor de ônibus) (B/C)|-30.06405|-51.18494||poa-lombada-bento-goncalves-3065-bc.mp3
+lombada|Porto Alegre - Av. Bento Gonçalves, 5017 (corredor de ônibus) (C/B)|-30.06211|-51.16547||poa-lombada-bento-goncalves-5017-cb.mp3
+lombada|Porto Alegre - Av. Bento Gonçalves defronte 5211 (corredor de ônibus) (B/C)|-30.0624|-51.16354||poa-lombada-bento-goncalves-5211-bc.mp3
+lombada|Porto Alegre - Av. Protásio Alves, 8415 (C/B)|-30.04031|-51.12786||poa-lombada-protasio-alves-8415-cb.mp3
+lombada|Porto Alegre - Av. Protásio Alves, 8600 (B/C)|-30.03958|-51.12584||poa-lombada-protasio-alves-8600-bc.mp3
+lombada|Porto Alegre - Av. Wenceslau Escobar, 3895 (C/B)|-30.12188|-51.25304||poa-lombada-wenceslau-escobar-3895-cb.mp3
+semaforo|Cachoeirinha - Av. Flores da Cunha x Rua Nilo Peçanha|-29.95484|-51.10551||cachoeirinha-semaforo-flores-da-cunha-nilo-pecanha.mp3
+semaforo|Cachoeirinha - Av. Fernando Ferrari x Av. Flores da Cunha|-29.95454|-51.1054||cachoeirinha-semaforo-fernando-ferrari-flores-da-cunha.mp3
+semaforo|Cachoeirinha - Av. Frederico Augusto Ritter, 3565|-29.91864|-51.10067||cachoeirinha-semaforo-frederico-augusto-ritter-salseiro.mp3
+semaforo|Cachoeirinha - Rua Obedy Cândido Vieira x Av. Frederico Augusto Ritter (equipamento A)|-29.91889|-51.10062||cachoeirinha-semaforo-obedy-candido-vieira-frederico-augusto-ritter-a.mp3
+semaforo|Cachoeirinha - Rua Obedy Cândido Vieira x Av. Frederico Augusto Ritter (equipamento B)|-29.91889|-51.10062||cachoeirinha-semaforo-obedy-candido-vieira-frederico-augusto-ritter-b.mp3
+lombada|Cachoeirinha - Av. Frederico Augusto Ritter, 7001|-29.89283|-51.09091|40|cachoeirinha-lombada-frederico-augusto-ritter-7001.mp3
+lombada|Cachoeirinha - Av. Frederico Augusto Ritter, 7100|-29.89124|-51.0906|40|cachoeirinha-lombada-frederico-augusto-ritter-7100.mp3
+lombada|Cachoeirinha - Av. Frederico Augusto Ritter, 5090|-29.90735|-51.09633|40|cachoeirinha-lombada-frederico-augusto-ritter-5090.mp3
+lombada|Cachoeirinha - Av. Frederico Augusto Ritter, 5255|-29.90424|-51.09593|40|cachoeirinha-lombada-frederico-augusto-ritter-5255.mp3
+lombada|Cachoeirinha - Av. Frederico Augusto Ritter, 2750|-29.92539|-51.10171|40|cachoeirinha-lombada-frederico-augusto-ritter-2750.mp3
+lombada|Cachoeirinha - Av. das Indústrias, 2270 (ambos os sentidos)|-29.93336|-51.1236|40|cachoeirinha-lombada-das-industrias-2270.mp3
+semaforo|Viamão - Rua Cirurgião Vaz Ferreira, nº 51|-30.08311|-51.02911||viamao-semaforo-cirurgiao-vaz-ferreira-51.mp3
+semaforo|Viamão - Estrada Bérico Bernardes, nº 48|-30.10088|-51.07513||viamao-semaforo-berico-bernardes-48.mp3
+semaforo|Viamão - Rua Plácido Mottin, nº 1000|-30.07326|-51.09774||viamao-semaforo-placido-mottin-1000.mp3
+semaforo|Viamão - Av. Liberdade, nº 1770|-30.0658|-51.1074||viamao-semaforo-liberdade-1770.mp3
+semaforo|Viamão - Av. Liberdade, nº 1710|-30.06631|-51.10727||viamao-semaforo-liberdade-1710.mp3
+semaforo|Viamão - Rua Rincão da Querência, nº 23|-30.06592|-51.10682||viamao-semaforo-rincao-da-querencia-23.mp3
+lombada|Viamão - Rua dos Açores, nº 951|-30.06971|-51.01617|40|viamao-lombada-acores-951.mp3
+lombada|Viamão - Rua dos Açores, nº 204|-30.07786|-51.02237|40|viamao-lombada-acores-204.mp3
+lombada|Viamão - Av. Liberdade, nº 843|-30.07298|-51.10879|40|viamao-lombada-liberdade-843.mp3
+lombada|Viamão - Av. Walter Jobim, nº 260|-30.06235|-51.111|40|viamao-lombada-walter-jobim-260.mp3
+lombada|Viamão - Av. Liberdade, nº 1696 (barreira eletrônica)|-30.06629|-51.10736|40|viamao-barreira-liberdade-1696.mp3
+semaforo|Gravataí - Avenida Dorival Cândido Luz de Oliveira, parada 68 (esquina com Avenida Itacolomi) (ambos os sentidos)|-29.93501|-51.044||gravatai-semaforo-dorival-itacolomi-parada68.mp3
+semaforo|Gravataí - Avenida Dorival Cândido Luz de Oliveira, parada 74 (semáforo com Rua Porto Seguro, Cohab C) (ambos os sentidos)|-29.93654|-51.01776||gravatai-semaforo-dorival-porto-seguro-parada74.mp3
+lombada|Gravataí - ERS-118, km 21,5, acesso ao Distrito Industrial (equipamento 1 de 2) (Gravataí–Viamão)|-29.95518|-51.00373|60|gravatai-lombada-ers-118-km21-5-a.mp3
+lombada|Gravataí - ERS-118, km 21,5, acesso ao Distrito Industrial (equipamento 2 de 2) (Gravataí–Viamão)|-29.95518|-51.00373|60|gravatai-lombada-ers-118-km21-5-b.mp3
